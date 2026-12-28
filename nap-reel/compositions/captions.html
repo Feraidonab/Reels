@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .cap { position: absolute; left: 160px; width: 760px; bottom: 676px; text-align: center; font-family: "Archivo Black", sans-serif; font-size: 72px; line-height: 1.14; color: #fff; -webkit-text-stroke: 16px #1c1833; paint-order: stroke fill; }
+    .cap b { font-weight: inherit; color: #ffd84a; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-1" class="cap clip" data-start="0" data-duration="2.5" data-track-index="0"><div id="cap-1-text">“I’ll just nap<br>for <b>5 minutes</b>.”</div></div>
+    <div id="cap-2" class="cap clip" data-start="2.75" data-duration="1.65" data-track-index="0"><div id="cap-2-text">“Five minutes.<br><b>Max.</b>”</div></div>
+    <div id="cap-3" class="cap clip" data-start="4.6" data-duration="0.95" data-track-index="0"><div id="cap-3-text">*alarm ringing*</div></div>
+    <div id="cap-4" class="cap clip" data-start="5.65" data-duration="0.75" data-track-index="0"><div id="cap-4-text">“<b>Nope.</b>”</div></div>
+    <div id="cap-5" class="cap clip" data-start="6.6" data-duration="2.35" data-track-index="0"><div id="cap-5-text"><b>5 minutes</b><br>later…</div></div>
+    <div id="cap-6" class="cap clip" data-start="10.1" data-duration="0.85" data-track-index="0"><div id="cap-6-text">“…wait.”</div></div>
+    <div id="cap-7" class="cap clip" data-start="11.1" data-duration="1.65" data-track-index="0"><div id="cap-7-text">“What <b>YEAR</b><br>is it?!”</div></div>
+    <div id="cap-8" class="cap clip" data-start="12.95" data-duration="2.05" data-track-index="0"><div id="cap-8-text">“Okay.<br><b>5 more</b> minutes.”</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap-2-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 2.75);
+    tl.fromTo("#cap-3-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 4.6);
+    tl.fromTo("#cap-4-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 5.65);
+    tl.fromTo("#cap-5-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 6.6);
+    tl.fromTo("#cap-6-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 10.1);
+    tl.fromTo("#cap-7-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 11.1);
+    tl.fromTo("#cap-8-text", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)" }, 12.95);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>
