@@ -1,0 +1,4 @@
+# The hyperframes-docs skill is only SKILL.md; the installer also copies the
+# whole docs site (~129 MB), which the skill does not use.
+/.claude/skills/hyperframes-docs/*
+!/.claude/skills/hyperframes-docs/SKILL.md
