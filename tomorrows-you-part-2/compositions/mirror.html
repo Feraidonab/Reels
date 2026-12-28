@@ -7,68 +7,68 @@
   </style>
   <div id="root" data-composition-id="mirror" data-width="1080" data-height="1920">
     <div id="mirror-stage" class="stage" data-layout-allow-overflow>
-      <div id="mirror-s1" class="shot clip" data-start="0" data-duration="0.48" data-track-index="0"><div id="mirror-p1" class="pun" data-layout-allow-overflow><div id="mirror-m1" class="mv" data-layout-allow-overflow><img id="mirror-i1" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
-      <div id="mirror-s2" class="shot clip" data-start="0.48" data-duration="0.55" data-track-index="0"><div id="mirror-p2" class="pun" data-layout-allow-overflow><div id="mirror-m2" class="mv" data-layout-allow-overflow><img id="mirror-i2" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
-      <div id="mirror-s3" class="shot clip" data-start="1.03" data-duration="0.99" data-track-index="0"><div id="mirror-p3" class="pun" data-layout-allow-overflow><div id="mirror-m3" class="mv" data-layout-allow-overflow><img id="mirror-i3" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
-      <div id="mirror-s4" class="shot clip" data-start="2.02" data-duration="0.74" data-track-index="0"><div id="mirror-p4" class="pun" data-layout-allow-overflow><div id="mirror-m4" class="mv" data-layout-allow-overflow><img id="mirror-i4" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
-      <div id="mirror-s5" class="shot clip" data-start="2.76" data-duration="0.84" data-track-index="0"><div id="mirror-p5" class="pun" data-layout-allow-overflow><div id="mirror-m5" class="mv" data-layout-allow-overflow><img id="mirror-i5" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
+      <div id="mirror-s1" class="shot clip" data-start="0" data-duration="0.66" data-track-index="0"><div id="mirror-p1" class="pun" data-layout-allow-overflow><div id="mirror-m1" class="mv" data-layout-allow-overflow><img id="mirror-i1" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
+      <div id="mirror-s2" class="shot clip" data-start="0.66" data-duration="0.76" data-track-index="0"><div id="mirror-p2" class="pun" data-layout-allow-overflow><div id="mirror-m2" class="mv" data-layout-allow-overflow><img id="mirror-i2" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
+      <div id="mirror-s3" class="shot clip" data-start="1.42" data-duration="1.32" data-track-index="0"><div id="mirror-p3" class="pun" data-layout-allow-overflow><div id="mirror-m3" class="mv" data-layout-allow-overflow><img id="mirror-i3" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
+      <div id="mirror-s4" class="shot clip" data-start="2.74" data-duration="1.38" data-track-index="0"><div id="mirror-p4" class="pun" data-layout-allow-overflow><div id="mirror-m4" class="mv" data-layout-allow-overflow><img id="mirror-i4" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
+      <div id="mirror-s5" class="shot clip" data-start="4.12" data-duration="0.85" data-track-index="0"><div id="mirror-p5" class="pun" data-layout-allow-overflow><div id="mirror-m5" class="mv" data-layout-allow-overflow><img id="mirror-i5" src="assets/img/09-mirror.jpg" alt="" /></div></div></div>
     </div>
     <div id="mirror-flash"></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#mirror-m1", { x: 0, y: 0, scale: 1 }, { x: -43.2, y: -62.4, scale: 1.08, duration: 0.48, ease: "none" }, 0);
+    tl.fromTo("#mirror-m1", { x: 0, y: 0, scale: 1 }, { x: -43.2, y: -62.4, scale: 1.08, duration: 0.66, ease: "none" }, 0);
     tl.fromTo("#mirror-p1", { scale: 1.1, transformOrigin: "540px 780px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0);
-    tl.fromTo("#mirror-m2", { x: -864.0, y: -319.0, scale: 1.8 }, { x: -1010.2, y: -402.2, scale: 1.95, duration: 0.55, ease: "none" }, 0.48);
-    tl.fromTo("#mirror-p2", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.48);
-    tl.fromTo("#mirror-m3", { x: -571.5, y: -32.5, scale: 1.9 }, { x: -688.5, y: -107.5, scale: 2.1, duration: 0.99, ease: "none" }, 1.03);
-    tl.fromTo("#mirror-p3", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.03);
-    tl.fromTo("#mirror-m4", { x: -1209.0, y: -541.0, scale: 2.2 }, { x: -1447.5, y: -707.5, scale: 2.5, duration: 0.74, ease: "none" }, 2.02);
-    tl.fromTo("#mirror-p4", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.02);
-    tl.fromTo("#mirror-m5", { x: -108.0, y: -256.0, scale: 1.6 }, { x: -229.5, y: -431.5, scale: 1.9, duration: 0.84, ease: "none" }, 2.76);
-    tl.fromTo("#mirror-p5", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.76);
-    tl.to("#mirror-stage", { x: 24, y: -14.4, duration: 0.04, ease: "none" }, 0.53);
-    tl.to("#mirror-stage", { x: -19.2, y: 11.5, duration: 0.04, ease: "none" }, 0.57);
-    tl.to("#mirror-stage", { x: 13.2, y: -7.9, duration: 0.04, ease: "none" }, 0.61);
-    tl.to("#mirror-stage", { x: -7.2, y: 4.3, duration: 0.04, ease: "none" }, 0.65);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 0.69);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 0.53);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 0.55);
-    tl.to("#mirror-stage", { x: 28, y: -16.8, duration: 0.04, ease: "none" }, 1.05);
-    tl.to("#mirror-stage", { x: -22.4, y: 13.4, duration: 0.04, ease: "none" }, 1.09);
-    tl.to("#mirror-stage", { x: 15.4, y: -9.2, duration: 0.04, ease: "none" }, 1.13);
-    tl.to("#mirror-stage", { x: -8.4, y: 5.0, duration: 0.04, ease: "none" }, 1.17);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 1.21);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 1.05);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 1.07);
-    tl.to("#mirror-stage", { x: 32, y: -19.2, duration: 0.04, ease: "none" }, 1.45);
-    tl.to("#mirror-stage", { x: -25.6, y: 15.4, duration: 0.04, ease: "none" }, 1.49);
-    tl.to("#mirror-stage", { x: 17.6, y: -10.6, duration: 0.04, ease: "none" }, 1.53);
-    tl.to("#mirror-stage", { x: -9.6, y: 5.8, duration: 0.04, ease: "none" }, 1.57);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 1.61);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 1.45);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 1.47);
-    tl.to("#mirror-stage", { x: 36, y: -21.6, duration: 0.04, ease: "none" }, 2.04);
-    tl.to("#mirror-stage", { x: -28.8, y: 17.3, duration: 0.04, ease: "none" }, 2.08);
-    tl.to("#mirror-stage", { x: 19.8, y: -11.9, duration: 0.04, ease: "none" }, 2.12);
-    tl.to("#mirror-stage", { x: -10.8, y: 6.5, duration: 0.04, ease: "none" }, 2.16);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 2.2);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 2.04);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 2.06);
-    tl.to("#mirror-stage", { x: 40, y: -24.0, duration: 0.04, ease: "none" }, 2.34);
-    tl.to("#mirror-stage", { x: -32.0, y: 19.2, duration: 0.04, ease: "none" }, 2.38);
-    tl.to("#mirror-stage", { x: 22.0, y: -13.2, duration: 0.04, ease: "none" }, 2.42);
-    tl.to("#mirror-stage", { x: -12.0, y: 7.2, duration: 0.04, ease: "none" }, 2.46);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 2.5);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 2.34);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 2.36);
-    tl.to("#mirror-stage", { x: 44, y: -26.4, duration: 0.04, ease: "none" }, 2.62);
-    tl.to("#mirror-stage", { x: -35.2, y: 21.1, duration: 0.04, ease: "none" }, 2.66);
-    tl.to("#mirror-stage", { x: 24.2, y: -14.5, duration: 0.04, ease: "none" }, 2.7);
-    tl.to("#mirror-stage", { x: -13.2, y: 7.9, duration: 0.04, ease: "none" }, 2.74);
-    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 2.78);
-    tl.set("#mirror-flash", { opacity: 0.75 }, 2.62);
-    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 2.64);
+    tl.fromTo("#mirror-m2", { x: -864.0, y: -319.0, scale: 1.8 }, { x: -1010.2, y: -402.2, scale: 1.95, duration: 0.76, ease: "none" }, 0.66);
+    tl.fromTo("#mirror-p2", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.66);
+    tl.fromTo("#mirror-m3", { x: -571.5, y: -32.5, scale: 1.9 }, { x: -688.5, y: -107.5, scale: 2.1, duration: 1.32, ease: "none" }, 1.42);
+    tl.fromTo("#mirror-p3", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.42);
+    tl.fromTo("#mirror-m4", { x: -1209.0, y: -541.0, scale: 2.2 }, { x: -1447.5, y: -707.5, scale: 2.5, duration: 1.38, ease: "none" }, 2.74);
+    tl.fromTo("#mirror-p4", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.74);
+    tl.fromTo("#mirror-m5", { x: -108.0, y: -256.0, scale: 1.6 }, { x: -229.5, y: -431.5, scale: 1.9, duration: 0.85, ease: "none" }, 4.12);
+    tl.fromTo("#mirror-p5", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 4.12);
+    tl.to("#mirror-stage", { x: 24, y: -14.4, duration: 0.04, ease: "none" }, 2.67);
+    tl.to("#mirror-stage", { x: -19.2, y: 11.5, duration: 0.04, ease: "none" }, 2.71);
+    tl.to("#mirror-stage", { x: 13.2, y: -7.9, duration: 0.04, ease: "none" }, 2.75);
+    tl.to("#mirror-stage", { x: -7.2, y: 4.3, duration: 0.04, ease: "none" }, 2.79);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 2.83);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 2.67);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 2.69);
+    tl.to("#mirror-stage", { x: 28, y: -16.8, duration: 0.04, ease: "none" }, 2.91);
+    tl.to("#mirror-stage", { x: -22.4, y: 13.4, duration: 0.04, ease: "none" }, 2.95);
+    tl.to("#mirror-stage", { x: 15.4, y: -9.2, duration: 0.04, ease: "none" }, 2.99);
+    tl.to("#mirror-stage", { x: -8.4, y: 5.0, duration: 0.04, ease: "none" }, 3.03);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 3.07);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 2.91);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 2.93);
+    tl.to("#mirror-stage", { x: 32, y: -19.2, duration: 0.04, ease: "none" }, 3.15);
+    tl.to("#mirror-stage", { x: -25.6, y: 15.4, duration: 0.04, ease: "none" }, 3.19);
+    tl.to("#mirror-stage", { x: 17.6, y: -10.6, duration: 0.04, ease: "none" }, 3.23);
+    tl.to("#mirror-stage", { x: -9.6, y: 5.8, duration: 0.04, ease: "none" }, 3.27);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 3.31);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 3.15);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 3.17);
+    tl.to("#mirror-stage", { x: 36, y: -21.6, duration: 0.04, ease: "none" }, 3.42);
+    tl.to("#mirror-stage", { x: -28.8, y: 17.3, duration: 0.04, ease: "none" }, 3.46);
+    tl.to("#mirror-stage", { x: 19.8, y: -11.9, duration: 0.04, ease: "none" }, 3.5);
+    tl.to("#mirror-stage", { x: -10.8, y: 6.5, duration: 0.04, ease: "none" }, 3.54);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 3.58);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 3.42);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 3.44);
+    tl.to("#mirror-stage", { x: 40, y: -24.0, duration: 0.04, ease: "none" }, 3.64);
+    tl.to("#mirror-stage", { x: -32.0, y: 19.2, duration: 0.04, ease: "none" }, 3.68);
+    tl.to("#mirror-stage", { x: 22.0, y: -13.2, duration: 0.04, ease: "none" }, 3.72);
+    tl.to("#mirror-stage", { x: -12.0, y: 7.2, duration: 0.04, ease: "none" }, 3.76);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 3.8);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 3.64);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 3.66);
+    tl.to("#mirror-stage", { x: 44, y: -26.4, duration: 0.04, ease: "none" }, 3.84);
+    tl.to("#mirror-stage", { x: -35.2, y: 21.1, duration: 0.04, ease: "none" }, 3.88);
+    tl.to("#mirror-stage", { x: 24.2, y: -14.5, duration: 0.04, ease: "none" }, 3.92);
+    tl.to("#mirror-stage", { x: -13.2, y: 7.9, duration: 0.04, ease: "none" }, 3.96);
+    tl.to("#mirror-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 4.0);
+    tl.set("#mirror-flash", { opacity: 0.75 }, 3.84);
+    tl.to("#mirror-flash", { opacity: 0, duration: 0.16 }, 3.86);
     window.__timelines["mirror"] = tl;
   </script>
 </template>

@@ -7,42 +7,42 @@
   </style>
   <div id="root" data-composition-id="phone" data-width="1080" data-height="1920">
     <div id="phone-stage" class="stage" data-layout-allow-overflow>
-      <div id="phone-s1" class="shot clip" data-start="0" data-duration="1.97" data-track-index="0"><div id="phone-p1" class="pun" data-layout-allow-overflow><div id="phone-m1" class="mv" data-layout-allow-overflow><img id="phone-i1" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
-      <div id="phone-s2" class="shot clip" data-start="1.97" data-duration="1.48" data-track-index="0"><div id="phone-p2" class="pun" data-layout-allow-overflow><div id="phone-m2" class="mv" data-layout-allow-overflow><img id="phone-i2" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
-      <div id="phone-s3" class="shot clip" data-start="3.45" data-duration="1.43" data-track-index="0"><div id="phone-p3" class="pun" data-layout-allow-overflow><div id="phone-m3" class="mv" data-layout-allow-overflow><img id="phone-i3" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
-      <div id="phone-s4" class="shot clip" data-start="4.88" data-duration="1.37" data-track-index="0"><div id="phone-p4" class="pun" data-layout-allow-overflow><div id="phone-m4" class="mv" data-layout-allow-overflow><img id="phone-i4" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
+      <div id="phone-s1" class="shot clip" data-start="0" data-duration="2.52" data-track-index="0"><div id="phone-p1" class="pun" data-layout-allow-overflow><div id="phone-m1" class="mv" data-layout-allow-overflow><img id="phone-i1" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
+      <div id="phone-s2" class="shot clip" data-start="2.52" data-duration="1.95" data-track-index="0"><div id="phone-p2" class="pun" data-layout-allow-overflow><div id="phone-m2" class="mv" data-layout-allow-overflow><img id="phone-i2" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
+      <div id="phone-s3" class="shot clip" data-start="4.47" data-duration="2.21" data-track-index="0"><div id="phone-p3" class="pun" data-layout-allow-overflow><div id="phone-m3" class="mv" data-layout-allow-overflow><img id="phone-i3" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
+      <div id="phone-s4" class="shot clip" data-start="6.68" data-duration="1.53" data-track-index="0"><div id="phone-p4" class="pun" data-layout-allow-overflow><div id="phone-m4" class="mv" data-layout-allow-overflow><img id="phone-i4" src="assets/img/11-phone.jpg" alt="" /></div></div></div>
     </div>
     <div id="phone-red"></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#phone-m1", { x: -756.0, y: -1139.8, scale: 1.7 }, { x: -864.0, y: -1251.5, scale: 1.8, duration: 1.97, ease: "none" }, 0);
+    tl.fromTo("#phone-m1", { x: -756.0, y: -1139.8, scale: 1.7 }, { x: -864.0, y: -1251.5, scale: 1.8, duration: 2.52, ease: "none" }, 0);
     tl.fromTo("#phone-p1", { scale: 1.1, transformOrigin: "540px 760px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0);
-    tl.fromTo("#phone-m2", { x: 0, y: 0, scale: 1 }, { x: -108.0, y: -19.0, scale: 1.1, duration: 1.48, ease: "none" }, 1.97);
-    tl.fromTo("#phone-p2", { scale: 1.1, transformOrigin: "540px 740px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.97);
-    tl.fromTo("#phone-m3", { x: -492.0, y: -184.0, scale: 1.6 }, { x: -588.8, y: -265.0, scale: 1.75, duration: 1.43, ease: "none" }, 3.45);
-    tl.fromTo("#phone-p3", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 3.45);
-    tl.fromTo("#phone-m4", { x: -1225.5, y: -1718.5, scale: 2.2 }, { x: -1466.2, y: -2053.8, scale: 2.5, duration: 1.37, ease: "none" }, 4.88);
-    tl.fromTo("#phone-p4", { scale: 1.1, transformOrigin: "540px 740px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 4.88);
-    tl.fromTo("#phone-red", { opacity: 0.1 }, { opacity: 1, duration: 0.3, repeat: 19, yoyo: true, ease: "sine.inOut" }, 0);
-    tl.to("#phone-stage", { x: -7.8, y: -6.0, duration: 0.05, ease: "none" }, 0.88);
-    tl.to("#phone-stage", { x: 6.7, y: -4.4, duration: 0.05, ease: "none" }, 0.93);
-    tl.to("#phone-stage", { x: -2.0, y: 3.3, duration: 0.05, ease: "none" }, 0.98);
-    tl.to("#phone-stage", { x: 6.5, y: -3.1, duration: 0.05, ease: "none" }, 1.03);
-    tl.to("#phone-stage", { x: -2.0, y: -1.4, duration: 0.05, ease: "none" }, 1.08);
-    tl.to("#phone-stage", { x: -8.5, y: 6.8, duration: 0.05, ease: "none" }, 1.13);
-    tl.to("#phone-stage", { x: -8.7, y: 8.3, duration: 0.05, ease: "none" }, 1.18);
-    tl.to("#phone-stage", { x: -6.3, y: -6.2, duration: 0.05, ease: "none" }, 1.23);
-    tl.set("#phone-stage", { x: 0, y: 0 }, 1.30);
-    tl.to("#phone-stage", { x: 6.3, y: 5.8, duration: 0.05, ease: "none" }, 1.50);
-    tl.to("#phone-stage", { x: -4.8, y: 1.0, duration: 0.05, ease: "none" }, 1.55);
-    tl.to("#phone-stage", { x: -0.4, y: 3.9, duration: 0.05, ease: "none" }, 1.60);
-    tl.to("#phone-stage", { x: -5.7, y: 5.9, duration: 0.05, ease: "none" }, 1.65);
-    tl.to("#phone-stage", { x: 8.9, y: 3.7, duration: 0.05, ease: "none" }, 1.70);
-    tl.to("#phone-stage", { x: 7.6, y: 7.9, duration: 0.05, ease: "none" }, 1.75);
-    tl.to("#phone-stage", { x: -2.2, y: 6.3, duration: 0.05, ease: "none" }, 1.80);
-    tl.to("#phone-stage", { x: 6.0, y: 1.6, duration: 0.05, ease: "none" }, 1.85);
-    tl.set("#phone-stage", { x: 0, y: 0 }, 1.92);
+    tl.fromTo("#phone-m2", { x: 0, y: 0, scale: 1 }, { x: -108.0, y: -19.0, scale: 1.1, duration: 1.95, ease: "none" }, 2.52);
+    tl.fromTo("#phone-p2", { scale: 1.1, transformOrigin: "540px 740px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.52);
+    tl.fromTo("#phone-m3", { x: -492.0, y: -184.0, scale: 1.6 }, { x: -588.8, y: -265.0, scale: 1.75, duration: 2.21, ease: "none" }, 4.47);
+    tl.fromTo("#phone-p3", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 4.47);
+    tl.fromTo("#phone-m4", { x: -1225.5, y: -1718.5, scale: 2.2 }, { x: -1466.2, y: -2053.8, scale: 2.5, duration: 1.53, ease: "none" }, 6.68);
+    tl.fromTo("#phone-p4", { scale: 1.1, transformOrigin: "540px 740px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 6.68);
+    tl.fromTo("#phone-red", { opacity: 0.1 }, { opacity: 1, duration: 0.3, repeat: 26, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#phone-stage", { x: -5.4, y: -7.7, duration: 0.05, ease: "none" }, 1.38);
+    tl.to("#phone-stage", { x: 5.1, y: 7.4, duration: 0.05, ease: "none" }, 1.43);
+    tl.to("#phone-stage", { x: 3.5, y: -6.9, duration: 0.05, ease: "none" }, 1.48);
+    tl.to("#phone-stage", { x: 8.6, y: 5.9, duration: 0.05, ease: "none" }, 1.53);
+    tl.to("#phone-stage", { x: 0.2, y: -9.0, duration: 0.05, ease: "none" }, 1.58);
+    tl.to("#phone-stage", { x: 6.2, y: 2.2, duration: 0.05, ease: "none" }, 1.63);
+    tl.to("#phone-stage", { x: 2.2, y: -8.7, duration: 0.05, ease: "none" }, 1.68);
+    tl.to("#phone-stage", { x: 4.2, y: -8.4, duration: 0.05, ease: "none" }, 1.73);
+    tl.set("#phone-stage", { x: 0, y: 0 }, 1.80);
+    tl.to("#phone-stage", { x: -0.4, y: -6.4, duration: 0.05, ease: "none" }, 1.98);
+    tl.to("#phone-stage", { x: -2.5, y: 7.0, duration: 0.05, ease: "none" }, 2.03);
+    tl.to("#phone-stage", { x: 4.5, y: 5.7, duration: 0.05, ease: "none" }, 2.08);
+    tl.to("#phone-stage", { x: -3.6, y: -2.0, duration: 0.05, ease: "none" }, 2.13);
+    tl.to("#phone-stage", { x: 1.9, y: -8.4, duration: 0.05, ease: "none" }, 2.18);
+    tl.to("#phone-stage", { x: -1.6, y: 8.5, duration: 0.05, ease: "none" }, 2.23);
+    tl.to("#phone-stage", { x: 4.6, y: 6.5, duration: 0.05, ease: "none" }, 2.28);
+    tl.to("#phone-stage", { x: -3.6, y: 3.4, duration: 0.05, ease: "none" }, 2.33);
+    tl.set("#phone-stage", { x: 0, y: 0 }, 2.40);
     window.__timelines["phone"] = tl;
   </script>
 </template>

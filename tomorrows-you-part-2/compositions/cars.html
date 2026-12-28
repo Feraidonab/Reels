@@ -6,52 +6,51 @@
   </style>
   <div id="root" data-composition-id="cars" data-width="1080" data-height="1920">
     <div id="cars-stage" class="stage" data-layout-allow-overflow>
-      <div id="cars-s1" class="shot clip" data-start="0" data-duration="0.45" data-track-index="0"><div id="cars-p1" class="pun" data-layout-allow-overflow><div id="cars-m1" class="mv" data-layout-allow-overflow><img id="cars-i1" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
-      <div id="cars-s2" class="shot clip" data-start="0.45" data-duration="0.89" data-track-index="0"><div id="cars-p2" class="pun" data-layout-allow-overflow><div id="cars-m2" class="mv" data-layout-allow-overflow><img id="cars-i2" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
-      <div id="cars-s3" class="shot clip" data-start="1.34" data-duration="0.7" data-track-index="0"><div id="cars-p3" class="pun" data-layout-allow-overflow><div id="cars-m3" class="mv" data-layout-allow-overflow><img id="cars-i3" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
-      <div id="cars-s4" class="shot clip" data-start="2.04" data-duration="0.77" data-track-index="0"><div id="cars-p4" class="pun" data-layout-allow-overflow><div id="cars-m4" class="mv" data-layout-allow-overflow><img id="cars-i4" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
+      <div id="cars-s1" class="shot clip" data-start="0" data-duration="0.61" data-track-index="0"><div id="cars-p1" class="pun" data-layout-allow-overflow><div id="cars-m1" class="mv" data-layout-allow-overflow><img id="cars-i1" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
+      <div id="cars-s2" class="shot clip" data-start="0.61" data-duration="1.15" data-track-index="0"><div id="cars-p2" class="pun" data-layout-allow-overflow><div id="cars-m2" class="mv" data-layout-allow-overflow><img id="cars-i2" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
+      <div id="cars-s3" class="shot clip" data-start="1.76" data-duration="0.7" data-track-index="0"><div id="cars-p3" class="pun" data-layout-allow-overflow><div id="cars-m3" class="mv" data-layout-allow-overflow><img id="cars-i3" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
+      <div id="cars-s4" class="shot clip" data-start="2.46" data-duration="0.73" data-track-index="0"><div id="cars-p4" class="pun" data-layout-allow-overflow><div id="cars-m4" class="mv" data-layout-allow-overflow><img id="cars-i4" src="assets/img/04-cars.jpg" alt="" /></div></div></div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#cars-m1", { x: 0, y: 0, scale: 1 }, { x: 0, y: -65.0, scale: 1.1, duration: 0.45, ease: "none" }, 0);
+    tl.fromTo("#cars-m1", { x: 0, y: 0, scale: 1 }, { x: 0, y: -65.0, scale: 1.1, duration: 0.61, ease: "none" }, 0);
     tl.fromTo("#cars-p1", { scale: 1.1, transformOrigin: "540px 760px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0);
-    tl.fromTo("#cars-m2", { x: -972.0, y: -1206.5, scale: 1.9 }, { x: -1134.0, y: -1361.8, scale: 2.05, duration: 0.89, ease: "none" }, 0.45);
-    tl.fromTo("#cars-p2", { scale: 1.1, transformOrigin: "540px 760px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.45);
-    tl.fromTo("#cars-m3", { x: 0, y: -1344.0, scale: 1.7 }, { x: 0, y: -1728.0, scale: 1.9, duration: 0.7, ease: "none" }, 1.34);
-    tl.fromTo("#cars-p3", { scale: 1.1, transformOrigin: "540px 1000px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.34);
-    tl.fromTo("#cars-m4", { x: -276.0, y: -15.8, scale: 1.7 }, { x: -372.0, y: -95.2, scale: 1.9, duration: 0.77, ease: "none" }, 2.04);
-    tl.fromTo("#cars-p4", { scale: 1.1, transformOrigin: "540px 660px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.04);
-    tl.to("#cars-stage", { x: 3.2, y: -2.2, duration: 0.05, ease: "none" }, 1.34);
-    tl.to("#cars-stage", { x: -0.9, y: -5.0, duration: 0.05, ease: "none" }, 1.39);
-    tl.to("#cars-stage", { x: -3.3, y: 0.4, duration: 0.05, ease: "none" }, 1.44);
-    tl.to("#cars-stage", { x: 2.1, y: 1.2, duration: 0.05, ease: "none" }, 1.49);
-    tl.to("#cars-stage", { x: -1.5, y: 5.0, duration: 0.05, ease: "none" }, 1.54);
-    tl.to("#cars-stage", { x: 1.4, y: -3.9, duration: 0.05, ease: "none" }, 1.59);
-    tl.to("#cars-stage", { x: -5.0, y: 5.5, duration: 0.05, ease: "none" }, 1.64);
-    tl.to("#cars-stage", { x: 5.8, y: 5.0, duration: 0.05, ease: "none" }, 1.69);
-    tl.to("#cars-stage", { x: 1.3, y: -2.3, duration: 0.05, ease: "none" }, 1.74);
-    tl.to("#cars-stage", { x: -5.1, y: -3.0, duration: 0.05, ease: "none" }, 1.79);
-    tl.to("#cars-stage", { x: -3.5, y: 5.4, duration: 0.05, ease: "none" }, 1.84);
-    tl.to("#cars-stage", { x: 5.1, y: 3.6, duration: 0.05, ease: "none" }, 1.89);
-    tl.to("#cars-stage", { x: -4.7, y: -3.5, duration: 0.05, ease: "none" }, 1.94);
-    tl.to("#cars-stage", { x: -2.7, y: 6.1, duration: 0.05, ease: "none" }, 1.99);
-    tl.to("#cars-stage", { x: -4.6, y: 4.0, duration: 0.05, ease: "none" }, 2.04);
-    tl.to("#cars-stage", { x: 2.5, y: 0.7, duration: 0.05, ease: "none" }, 2.09);
-    tl.to("#cars-stage", { x: 6.6, y: -3.4, duration: 0.05, ease: "none" }, 2.14);
-    tl.to("#cars-stage", { x: 0.4, y: -5.0, duration: 0.05, ease: "none" }, 2.19);
-    tl.to("#cars-stage", { x: -6.0, y: -7.0, duration: 0.05, ease: "none" }, 2.24);
-    tl.to("#cars-stage", { x: -2.8, y: -5.7, duration: 0.05, ease: "none" }, 2.29);
-    tl.to("#cars-stage", { x: -6.8, y: 7.6, duration: 0.05, ease: "none" }, 2.34);
-    tl.to("#cars-stage", { x: -3.3, y: 6.1, duration: 0.05, ease: "none" }, 2.39);
-    tl.to("#cars-stage", { x: 3.2, y: 3.7, duration: 0.05, ease: "none" }, 2.44);
-    tl.to("#cars-stage", { x: 2.5, y: 7.4, duration: 0.05, ease: "none" }, 2.49);
-    tl.to("#cars-stage", { x: 6.3, y: 3.6, duration: 0.05, ease: "none" }, 2.54);
-    tl.to("#cars-stage", { x: 1.0, y: 3.3, duration: 0.05, ease: "none" }, 2.59);
-    tl.to("#cars-stage", { x: 3.8, y: 0.9, duration: 0.05, ease: "none" }, 2.64);
-    tl.to("#cars-stage", { x: 0.0, y: -6.0, duration: 0.05, ease: "none" }, 2.69);
-    tl.to("#cars-stage", { x: 6.1, y: -0.3, duration: 0.05, ease: "none" }, 2.74);
-    tl.set("#cars-stage", { x: 0, y: 0 }, 2.81);
+    tl.fromTo("#cars-m2", { x: -972.0, y: -1206.5, scale: 1.9 }, { x: -1134.0, y: -1361.8, scale: 2.05, duration: 1.15, ease: "none" }, 0.61);
+    tl.fromTo("#cars-p2", { scale: 1.1, transformOrigin: "540px 760px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.61);
+    tl.fromTo("#cars-m3", { x: 0, y: -1344.0, scale: 1.7 }, { x: 0, y: -1728.0, scale: 1.9, duration: 0.7, ease: "none" }, 1.76);
+    tl.fromTo("#cars-p3", { scale: 1.1, transformOrigin: "540px 1000px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.76);
+    tl.fromTo("#cars-m4", { x: -276.0, y: -15.8, scale: 1.7 }, { x: -372.0, y: -95.2, scale: 1.9, duration: 0.73, ease: "none" }, 2.46);
+    tl.fromTo("#cars-p4", { scale: 1.1, transformOrigin: "540px 660px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.46);
+    tl.to("#cars-stage", { x: -1.1, y: -0.8, duration: 0.05, ease: "none" }, 1.76);
+    tl.to("#cars-stage", { x: -4.9, y: 3.9, duration: 0.05, ease: "none" }, 1.81);
+    tl.to("#cars-stage", { x: -5.1, y: 4.9, duration: 0.05, ease: "none" }, 1.86);
+    tl.to("#cars-stage", { x: -3.8, y: -3.7, duration: 0.05, ease: "none" }, 1.91);
+    tl.to("#cars-stage", { x: 3.9, y: 3.6, duration: 0.05, ease: "none" }, 1.96);
+    tl.to("#cars-stage", { x: -3.1, y: 0.6, duration: 0.05, ease: "none" }, 2.01);
+    tl.to("#cars-stage", { x: -0.3, y: 2.6, duration: 0.05, ease: "none" }, 2.06);
+    tl.to("#cars-stage", { x: -3.8, y: 3.9, duration: 0.05, ease: "none" }, 2.11);
+    tl.to("#cars-stage", { x: 6.1, y: 2.5, duration: 0.05, ease: "none" }, 2.16);
+    tl.to("#cars-stage", { x: 5.3, y: 5.5, duration: 0.05, ease: "none" }, 2.21);
+    tl.to("#cars-stage", { x: -1.5, y: 4.4, duration: 0.05, ease: "none" }, 2.26);
+    tl.to("#cars-stage", { x: 4.4, y: 1.1, duration: 0.05, ease: "none" }, 2.31);
+    tl.to("#cars-stage", { x: -5.2, y: 1.6, duration: 0.05, ease: "none" }, 2.36);
+    tl.to("#cars-stage", { x: 5.6, y: -2.7, duration: 0.05, ease: "none" }, 2.41);
+    tl.to("#cars-stage", { x: 2.0, y: 5.5, duration: 0.05, ease: "none" }, 2.46);
+    tl.to("#cars-stage", { x: 1.4, y: -6.6, duration: 0.05, ease: "none" }, 2.51);
+    tl.to("#cars-stage", { x: 1.9, y: -3.5, duration: 0.05, ease: "none" }, 2.56);
+    tl.to("#cars-stage", { x: 5.3, y: 2.4, duration: 0.05, ease: "none" }, 2.61);
+    tl.to("#cars-stage", { x: -2.9, y: 5.9, duration: 0.05, ease: "none" }, 2.66);
+    tl.to("#cars-stage", { x: 1.9, y: -2.5, duration: 0.05, ease: "none" }, 2.71);
+    tl.to("#cars-stage", { x: 5.2, y: 6.1, duration: 0.05, ease: "none" }, 2.76);
+    tl.to("#cars-stage", { x: 6.2, y: 6.1, duration: 0.05, ease: "none" }, 2.81);
+    tl.to("#cars-stage", { x: 2.6, y: 3.2, duration: 0.05, ease: "none" }, 2.86);
+    tl.to("#cars-stage", { x: 1.7, y: 0.4, duration: 0.05, ease: "none" }, 2.91);
+    tl.to("#cars-stage", { x: 8.1, y: -2.5, duration: 0.05, ease: "none" }, 2.96);
+    tl.to("#cars-stage", { x: -7.1, y: 3.6, duration: 0.05, ease: "none" }, 3.01);
+    tl.to("#cars-stage", { x: -0.0, y: 0.8, duration: 0.05, ease: "none" }, 3.06);
+    tl.to("#cars-stage", { x: 1.7, y: -4.4, duration: 0.05, ease: "none" }, 3.11);
+    tl.set("#cars-stage", { x: 0, y: 0 }, 3.19);
     window.__timelines["cars"] = tl;
   </script>
 </template>

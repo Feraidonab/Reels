@@ -12,6 +12,7 @@ for tag in re.findall(r'<audio [^>]*>',h):
 # weight towards what the ear (and a phone speaker) hears
 def w(x): X=np.fft.rfft(x); f=np.fft.rfftfreq(len(x),1/sr); return np.fft.irfft(X*(f>250)*(f<5500),len(x))
 V,O,M=map(w,(V,O,M)); db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9)
+L=[l for l in J['lines'] if l['who']!='-']; print('overlapping lines:',sum(b['start']<a['end'] for a,b in zip(L,L[1:])),' shortest pause when the speaker changes: %.2fs'%min(b['start']-a['end'] for a,b in zip(L,L[1:]) if a['who']!=b['who']))
 for l in J['lines']:
     if l['who']=='-': continue
     s=slice(int(l['start']*sr),int(l['end']*sr)); print('%-8s%s %5.1fs voice %.0f  music %.0f  fx %.0f  lead %.1f%s'%(l['scene'],l['who'],l['start'],db(V[s]),db(M[s]),db(O[s]),db(V[s])-db(M[s]+O[s]),'  <<' if db(V[s])-db(M[s]+O[s])<9 else ''))

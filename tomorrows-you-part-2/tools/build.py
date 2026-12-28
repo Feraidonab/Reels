@@ -3,7 +3,8 @@ import json,re,os,random
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J=json.load(open(root+'/tools/timing.json')); T=J['total']; random.seed(4)
 SC={}
 for l in J['lines']: SC.setdefault(l['scene'],[]).append(l)
-names=list(SC); st=[0]+[round(SC[n][0]['start']-.08,2) for n in names[1:]]+[T]
+names=list(SC); LEAD={'press':.12,'faces':.32,'door':.75}   # picture (and its sound) arrives this long before the voice
+st=[0]+[round(SC[n][0]['start']-LEAD.get(n,.08),2) for n in names[1:]]+[T]
 FL=round(SC['swap'][4]['end']+.75,2)            # the flash: the swap itself
 st[names.index('wake')]=FL
 W={n:(st[i],round(st[i+1]-st[i],2)) for i,n in enumerate(names)}
@@ -63,7 +64,7 @@ scene('hook','''    #hook-tag { position: absolute; left: 190px; top: 300px; wid
     #hook-red { position: absolute; inset: 0; background: rgba(190,10,20,.55); mix-blend-mode: multiply; opacity: 0; }
 ''',div('hook-red')+f'    <div id="hook-tag" class="clip" data-start="0" data-duration="{D("hook")}" data-track-index="1"><div id="hook-tag-in">Tomorrow’s You: Part 2</div></div>\n',
  ''.join(f'    tl.set("#hook-red", {{ opacity: {o} }}, {x});\n' for x,o in((.42,1),(.5,0),(.62,1),(.7,0),(.82,1),(.9,0),(1.02,1),(1.1,0)))+rumble('hook',.4,1.3,8,18))
-pr=s('press',0,2)
+pr=round(e('press',0)-.3,2)
 scene('press','''    #press-btn { position: absolute; left: 180px; top: 800px; width: 720px; height: 180px; } #press-btn-in { width: 100%; height: 100%; border-radius: 90px; background: #ffbe4d; color: #1a0f00; box-shadow: 0 0 90px rgba(255,180,60,.7); display: flex; align-items: center; justify-content: center; font: 400 100px "Archivo Black", sans-serif; letter-spacing: .04em; }
 ''',f'    <div id="press-btn" class="clip" data-start="{s("press",0,1)}" data-duration="{round(D("press")-s("press",0,1),2)}" data-track-index="1"><div id="press-btn-in">SWAP</div></div>\n',
  f'''    tl.fromTo("#press-btn-in", {{ scale: 0.7, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.22, ease: "back.out(1.6)" }}, {s('press',0,1)});
@@ -72,7 +73,7 @@ scene('press','''    #press-btn { position: absolute; left: 180px; top: 800px; w
 ''')
 g=lambda i:(e('swap',i))
 scene('swap','    #swap-dark { position: absolute; inset: 0; background: #020208; opacity: 0; }\n'+glow('swap-gold','rgba(255,190,70,.5)',540,960,1100),div('swap-gold')+div('swap-dark'),
- ''.join(f'    tl.set("#swap-dark", {{ opacity: {o} }}, {x+s("swap",0)+.4:.2f});\n' for x,o in((0,.85),(.07,.2),(.14,.9),(.24,.3),(.32,.93)))+f'    tl.to("#swap-dark", {{ opacity: 0, duration: 0.12 }}, {s("swap",1)});\n'
+ ''.join(f'    tl.set("#swap-dark", {{ opacity: {o} }}, {x+e("swap",0)-.05:.2f});\n' for x,o in((0,.85),(.07,.2),(.14,.9),(.24,.3),(.32,.93)))+f'    tl.to("#swap-dark", {{ opacity: 0, duration: 0.12 }}, {s("swap",1)});\n'
  +pulse('#swap-gold',s('swap',1),D('swap')-s('swap',1),.1,.8,.3)+rumble('swap',s('swap',1),D('swap')-.02,14,30))
 scene('wake',glow('wake-sun','rgba(255,220,150,.35)',860,480,900),div('wake-sun'),pulse('#wake-sun',0,D('wake'),.4,1,1.0)+f'    tl.fromTo("#wake-m1", {{ filter: "blur(26px)" }}, {{ filter: "blur(0px)", duration: 0.9, ease: "power2.out" }}, 0);\n')
 scene('watches',glow('watches-gold','rgba(255,200,90,.3)',900,700,700),div('watches-gold'),pulse('#watches-gold',0,D('watches'),.2,1,.5))
@@ -89,11 +90,11 @@ scene('watch','    .dial { position: absolute; left: 625px; top: 1093px; width: 
 scene('chef','    #chef-night { position: absolute; inset: 0; background: #1c2a78; mix-blend-mode: multiply; opacity: .55; }\n    #chef-dim { position: absolute; inset: 0; background: rgba(3,4,20,.22); opacity: 0; }\n',div('chef-night')+div('chef-dim'),f'    tl.fromTo("#chef-night", {{ opacity: 0.55 }}, {{ opacity: 0.8, duration: 0.1 }}, {s("chef",2)});\n    tl.fromTo("#chef-dim", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.1 }}, {s("chef",2)});\n')
 scene('stop','    #stop-dark { position: absolute; inset: 0; background: #0a0d2c; mix-blend-mode: multiply; opacity: 0; }\n',div('stop-dark'),f'    tl.fromTo("#stop-dark", {{ opacity: 0 }}, {{ opacity: 0.72, duration: 0.5, ease: "power2.in" }}, {e("stop",0)-.5:.2f});\n    tl.to("#stop-dark", {{ opacity: 0.45, duration: 0.1 }}, {s("stop",1)});\n'+''.join(shake('stop',s('stop',1,c)+.02,9) for c in(1,2,3)))
 scene('faces',glow('faces-red','rgba(255,20,30,.3)',540,700,1100),div('faces-red'),pulse('#faces-red',0,D('faces'),.1,1,.25)+shake('faces',.02,30)+shake('faces',s('faces',1)+.05,18))
-bg=[s('mirror',0,1)+.05,s('mirror',0,2)+.02,s('mirror',0,2)+.42,e('mirror',0)+.12,e('mirror',0)+.42,e('mirror',0)+.7]
+bg=[e('mirror',0)+x for x in(.03,.27,.51,.78,1.0,1.2)]
 scene('mirror',glow('mirror-flash','rgba(255,255,255,.5)',740,480,700),div('mirror-flash'),''.join(shake('mirror',x,24+4*i)+f'    tl.set("#mirror-flash", {{ opacity: 0.75 }}, {x:.2f});\n    tl.to("#mirror-flash", {{ opacity: 0, duration: 0.16 }}, {x+.02:.2f});\n' for i,x in enumerate(bg)))
 scene('door','','',shake('door',s('door',2)+.02,20)+shake('door',s('door',2)+.35,20)+shake('door',s('door',2)+.65,26))
-bz=e('phone',0)-.15
-scene('phone',glow('phone-red','rgba(255,20,20,.45)',800,1100,900),div('phone-red'),pulse('#phone-red',0,D('phone'),.1,1,.3)+rumble('phone',bz,bz+.42,9,9)+rumble('phone',bz+.62,bz+1.04,9,9))
+bz=e('phone',0)+.05
+scene('phone',glow('phone-red','rgba(255,20,20,.45)',800,1100,900),div('phone-red'),pulse('#phone-red',0,D('phone'),.1,1,.3)+rumble('phone',bz,bz+.42,9,9)+rumble('phone',bz+.6,bz+1.02,9,9))
 scene('choice',glow('choice-gold','rgba(255,190,60,.34)',100,700,800)+glow('choice-blue','rgba(70,120,255,.3)',1000,800,800),div('choice-gold')+div('choice-blue'),pulse('#choice-gold',0,s('choice',1),.2,1,.4)+f'    tl.to("#choice-gold", {{ opacity: 0, duration: 0.1 }}, {s("choice",1)});\n'+pulse('#choice-blue',s('choice',1),D('choice')-s('choice',1),.2,1,.4))
 dE=D('end'); b2=.45
 scene('end','''    #end-dim { position: absolute; inset: 0; background: linear-gradient(rgba(5,5,14,.1), rgba(5,5,14,.15) 30%, rgba(5,5,14,.8) 42%, rgba(5,5,14,.9)); }
@@ -152,18 +153,18 @@ open(root+'/compositions/atmos.html','w').write('''<template>
 # sound effects: (id, file, at, seconds, trim, volume, fade out)
 A='audio/%s.wav';M='sfx/%s.mp3'; SC2=lambda n,i:SC[n][i]
 L=lambda f:__import__('wave').open(f'{root}/assets/audio/{f}.wav'); dur=lambda f:(lambda w:w.getnframes()/w.getframerate())(L(f))
-FX=[('hook-hit',M%'impact-bass-2',0,.5,0,.3,.4),('hook-g',M%'glitch-1',.4,1.1,0,.16,.4),('press',M%'click',ab('press',pr+.42),.3,.05,1.4,0),
-('lights',A%'powerdown',ab("swap",s("swap",0)+.4),.5,0,.4,.1),('spin',A%'spin',SC2('swap',0)['start'],dur('spin'),0,.42,0),('crack',A%'crack',ab('swap',s('swap',1,1)),.9,0,.4,.2),
+FX=[('hook-hit',M%'impact-bass-2',0,.3,0,.4,.2),('hook-g',M%'glitch-1',e('hook',0),.45,0,.2,.3),('press',M%'click',ab('press',pr+.41),.3,.05,1.4,0),
+('lights',A%'powerdown',ab("swap",e("swap",0)-.05),.5,0,.4,.1),('spin',A%'spin',SC2('swap',0)['start'],dur('spin'),0,.42,0),('crack',A%'crack',ab('swap',e('swap',1)),.65,0,.5,.2),
 ('whoosh1',A%'bigwhoosh',FL-.5,1.5,0,1.0,.3),('whoosh2',M%'whoosh',FL-.13,.57,0,.6,0),('flash',M%'impact-bass-2',FL,1.0,0,.45,.7),
-('engine',A%'engine',SC2('cars',0)['start']+.1,dur('engine')-.1,0,.55,.4),('dinner',A%'dinner',SC2('dinner',0)['start']-.1,dur('dinner'),0,.36,.4),
+('engine',A%'engine',SC2('cars',0)['end']+.1,dur('engine'),0,.55,.4),('dinner',A%'dinner',SC2('dinner',0)['start']-.1,dur('dinner'),0,.36,.4),
 ('ticking',A%'ticking',SC2('watch',0)['start'],dur('ticking'),0,.5,.2),('chef',M%'impact-bass-1',SC2('chef',2)['end']+.05,.5,.03,.3,.4),
-('faces',M%'impact-bass-2',W['faces'][0]-.05,.35,0,.4,.3),('faces-g',M%'glitch-1',W['faces'][0],1,0,.16,.5),
-('door',A%'creak',W['door'][0]-.1,1.6,0,.16,.3),('door-hit',M%'impact-bass-1',SC2('door',1)['end']+.02,.12,.03,.35,.08),
-('buzz',A%'buzz',W['phone'][0]+bz,1.7,0,.5,0),('yours',M%'impact-bass-2',SC2('phone',3)['end']+.03,.7,0,.35,.5),
+('faces',M%'impact-bass-2',W['faces'][0]-.05,.38,0,.4,.3),('faces-g',M%'glitch-1',W['faces'][0]-.1,.42,0,.16,.2),
+('door',A%'creak',W['door'][0]-.3,1.1,0,.3,.3),('door-hit',M%'impact-bass-1',SC2('door',1)['end']+.02,.28,.03,.4,.15),
+('buzz',A%'buzz',W['phone'][0]+bz,1.1,0,.5,0),('yours',M%'impact-bass-2',SC2('phone',3)['end']+.03,.7,0,.35,.5),
 ('glass',A%'glass',ab('mirror',bg[-1]),.5,0,.3,.35),('run',M%'whoosh-short',ab('mirror',e('mirror',1)),.57,0,.5,0),
 ('stay',M%'impact-bass-1',W['end'][0],.4,.03,.45,.3),('back',M%'impact-bass-1',W['end'][0]+b2,.8,.03,.5,.5),('count',A%'countdown',W['end'][0],dur('countdown')-.1,0,.45,.2)]
-FX+=[(f'turn{c}',M%'whoosh-short',ab('stop',s('stop',1,c)-.12),.57,0,.22,0) for c in(1,2,3)]
-FX+=[(f'bang{i+1}',A%'bang',ab('mirror',x),.7 if i>2 else .38,0,(.4,.4,.4,.75,.8,.9)[i],.25) for i,x in enumerate(bg)]
+FX+=[(f'turn{c}',M%'whoosh-short',ab('stop',s('stop',1,c)-.12),.57,0,.08,0) for c in(1,2,3)]
+FX+=[(f'bang{i+1}',A%'bang',ab('mirror',x),.7 if i>2 else .38,0,(.6,.65,.7,.8,.85,.95)[i],.25) for i,x in enumerate(bg)]
 lanes=[];au=''
 for id_,f,a,d,m,v,fo in sorted(FX,key=lambda x:x[2]):
     a=round(a,2);d=round(min(d,T-a),2); ln=next((i for i,x in enumerate(lanes) if x<=a),None)
@@ -187,7 +188,7 @@ open(root+'/index.html','w').write(f'''<!doctype html>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{T}" data-width="1080" data-height="1920">
 {hosts}
-      <audio id="voices" src="assets/audio/voices.wav" data-start="0" data-duration="{T}" data-track-index="3" data-volume="1.7"></audio>
+      <audio id="voices" src="assets/audio/voices.wav" data-start="0" data-duration="{T}" data-track-index="3" data-volume="1.8"></audio>
       <audio id="music" src="assets/audio/music.wav" data-start="0" data-duration="{T}" data-track-index="4" data-volume="1.5"></audio>
 {au}    </div>
     <script>
