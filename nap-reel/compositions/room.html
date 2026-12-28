@@ -136,8 +136,8 @@
     tl.fromTo(driver, { t: 0 }, { t: 15, duration: 15, ease: "none" }, 0);
 
     // 1. The promise: five fingers up.
-    talk(0.15, 1.75, "#m-smile");
-    swap("#m-talk", "#m-smile", 1.85);
+    talk(0.15, 1.70, "#m-smile");
+    swap("#m-talk", "#m-smile", 1.80);
     tl.fromTo("#arm-raised", { rotation: 0, svgOrigin: "580 765" }, { rotation: 9, svgOrigin: "580 765", duration: 0.24, repeat: 7, yoyo: true, ease: "sine.inOut" }, 0.1);
     tl.fromTo("#head", { rotation: 0, svgOrigin: "520 715" }, { rotation: -5, svgOrigin: "520 715", duration: 0.45, repeat: 3, yoyo: true, ease: "sine.inOut" }, 0.1);
 
@@ -221,8 +221,8 @@
     tl.to("#drop", { y: 0, duration: 0.3, ease: "power2.out" }, 11.0);
     tl.to("#dark", { opacity: 0.16, duration: 0.08 }, 11.12);
     tl.to("#lamp-glow", { opacity: 0.7, duration: 0.08 }, 11.12);
-    talk(11.15, 12.3, "#m-smile");
-    swap("#m-talk", "#m-smile", 12.6);
+    talk(11.15, 12.12, "#m-smile");
+    swap("#m-talk", "#m-smile", 12.22);
     tl.fromTo("#pupils", { x: 0 }, { x: -14, duration: 0.09, ease: "power3.out" }, 11.55);
     tl.to("#pupils", { x: 14, duration: 0.09, ease: "power3.out" }, 11.85);
     tl.to("#pupils", { x: 0, duration: 0.09 }, 12.2);
