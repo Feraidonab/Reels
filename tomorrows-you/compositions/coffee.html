@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #coffee-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 620px at 880px 420px, rgba(255,210,140,.22), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="coffee" data-width="1080" data-height="1920">
+    <div id="coffee-stage" class="stage" data-layout-allow-overflow>
+      <div id="coffee-s1" class="shot clip" data-start="0" data-duration="2.79" data-track-index="0"><div id="coffee-m1" class="mv" data-layout-allow-overflow><img id="coffee-i1" src="assets/img/4-coffee.jpg" alt="" /></div></div>
+      <div id="coffee-s2" class="shot clip" data-start="2.79" data-duration="1.93" data-track-index="0"><div id="coffee-m2" class="mv" data-layout-allow-overflow><img id="coffee-i2" src="assets/img/4-coffee.jpg" alt="" /></div></div>
+      <div id="coffee-s3" class="shot clip" data-start="4.72" data-duration="1.5" data-track-index="0"><div id="coffee-m3" class="mv" data-layout-allow-overflow><img id="coffee-i3" src="assets/img/4-coffee.jpg" alt="" /></div></div>
+      <div id="coffee-s4" class="shot clip" data-start="6.22" data-duration="1.47" data-track-index="0"><div id="coffee-m4" class="mv" data-layout-allow-overflow><img id="coffee-i4" src="assets/img/4-coffee.jpg" alt="" /></div></div>
+      <div id="coffee-s5" class="shot clip" data-start="7.69" data-duration="2.49" data-track-index="0"><div id="coffee-m5" class="mv" data-layout-allow-overflow><img id="coffee-i5" src="assets/img/4-coffee.jpg" alt="" /></div></div>
+    </div>
+    <div id="coffee-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#coffee-m1", { x: 0, y: 0, scale: 1 }, { x: -97.2, y: -17.5, scale: 1.09, duration: 2.79, ease: "none" }, 0);
+    tl.fromTo("#coffee-m2", { x: -543.8, y: -892.0, scale: 1.7 }, { x: -639.4, y: -1036.0, scale: 1.85, duration: 1.93, ease: "none" }, 2.79);
+    tl.fromTo("#coffee-m3", { x: -798.8, y: -1193.0, scale: 2.1 }, { x: -837.0, y: -1248.8, scale: 2.16, duration: 1.5, ease: "none" }, 4.72);
+    tl.fromTo("#coffee-m4", { x: -688.5, y: -505.5, scale: 2.1 }, { x: -747.0, y: -561.0, scale: 2.2, duration: 1.47, ease: "none" }, 6.22);
+    tl.fromTo("#coffee-m5", { x: -1080, y: -520.0, scale: 2 }, { x: -1350.0, y: -670.0, scale: 2.25, duration: 2.49, ease: "none" }, 7.69);
+    tl.fromTo("#coffee-glow", { opacity: 0.3 }, { opacity: 1, duration: 1.6, repeat: 5, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#coffee-stage", { x: 3, y: -1.5, duration: 0.045, ease: "none" }, 7.19);
+    tl.to("#coffee-stage", { x: -2.4, y: 1.2, duration: 0.045, ease: "none" }, 7.235);
+    tl.to("#coffee-stage", { x: 1.7, y: -0.8, duration: 0.045, ease: "none" }, 7.28);
+    tl.to("#coffee-stage", { x: -0.9, y: 0.4, duration: 0.045, ease: "none" }, 7.325);
+    tl.to("#coffee-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 7.37);
+    window.__timelines["coffee"] = tl;
+  </script>
+</template>

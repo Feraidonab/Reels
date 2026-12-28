@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #smirk-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 560px at 760px 900px, rgba(255,150,50,.26), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="smirk" data-width="1080" data-height="1920">
+    <div id="smirk-stage" class="stage" data-layout-allow-overflow>
+      <div id="smirk-s1" class="shot clip" data-start="0" data-duration="1.69" data-track-index="0"><div id="smirk-m1" class="mv" data-layout-allow-overflow><img id="smirk-i1" src="assets/img/2-smirk.jpg" alt="" /></div></div>
+      <div id="smirk-s2" class="shot clip" data-start="1.69" data-duration="2.45" data-track-index="0"><div id="smirk-m2" class="mv" data-layout-allow-overflow><img id="smirk-i2" src="assets/img/2-smirk.jpg" alt="" /></div></div>
+      <div id="smirk-s3" class="shot clip" data-start="4.14" data-duration="3.11" data-track-index="0"><div id="smirk-m3" class="mv" data-layout-allow-overflow><img id="smirk-i3" src="assets/img/2-smirk.jpg" alt="" /></div></div>
+      <div id="smirk-s4" class="shot clip" data-start="7.25" data-duration="1.83" data-track-index="0"><div id="smirk-m4" class="mv" data-layout-allow-overflow><img id="smirk-i4" src="assets/img/2-smirk.jpg" alt="" /></div></div>
+    </div>
+    <div id="smirk-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#smirk-m1", { x: 0, y: 0, scale: 1 }, { x: -75.6, y: -2.5, scale: 1.07, duration: 1.69, ease: "none" }, 0);
+    tl.fromTo("#smirk-m2", { x: -540.0, y: -620.0, scale: 1.5 }, { x: -669.6, y: -735.2, scale: 1.62, duration: 2.45, ease: "none" }, 1.69);
+    tl.fromTo("#smirk-m3", { x: -312.0, y: -108.1, scale: 1.42 }, { x: -420.0, y: -208.0, scale: 1.6, duration: 3.11, ease: "none" }, 4.14);
+    tl.fromTo("#smirk-m4", { x: -810.0, y: -965.0, scale: 1.75 }, { x: -972.0, y: -1118.0, scale: 1.9, duration: 1.83, ease: "none" }, 7.25);
+    tl.fromTo("#smirk-glow", { opacity: 0.1 }, { opacity: 0.9, duration: 0.9, repeat: 9, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#smirk-m4", { rotation: 0 }, { rotation: -1.2, duration: 0.07, repeat: 1, yoyo: true, ease: "power2.out" }, 8.4);
+    window.__timelines["smirk"] = tl;
+  </script>
+</template>

@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #shock-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 700px at 560px 720px, rgba(255,190,90,.24), transparent); mix-blend-mode: screen; }
+    #shock-dim { position: absolute; inset: 0; background: rgba(4,5,16,.72); }
+    #shock-vid { position: absolute; left: 230px; top: 300px; width: 620px; height: 730px; }
+    #shock-card { position: absolute; inset: 0; border-radius: 44px; overflow: hidden; border: 8px solid #ffb35c; box-shadow: 0 0 90px rgba(255,160,70,.55); background: #000; }
+    #shock-clip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #shock-tag { position: absolute; left: 0; right: 0; top: 0; padding: 20px 0 18px; text-align: center; background: rgba(8,6,16,.86); color: #ffd9a0; font: 700 36px "Space Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="shock" data-width="1080" data-height="1920">
+    <div id="shock-stage" class="stage" data-layout-allow-overflow>
+      <div id="shock-s1" class="shot clip" data-start="0" data-duration="2.07" data-track-index="0"><div id="shock-m1" class="mv" data-layout-allow-overflow><img id="shock-i1" src="assets/img/3-shock.jpg" alt="" /></div></div>
+      <div id="shock-s2" class="shot clip" data-start="2.07" data-duration="1.47" data-track-index="0"><div id="shock-m2" class="mv" data-layout-allow-overflow><img id="shock-i2" src="assets/img/3-shock.jpg" alt="" /></div></div>
+      <div id="shock-s3" class="shot clip" data-start="3.54" data-duration="9.06" data-track-index="0"><div id="shock-m3" class="mv" data-layout-allow-overflow><img id="shock-i3" src="assets/img/3-shock.jpg" alt="" /></div></div>
+      <div id="shock-s4" class="shot clip" data-start="12.600000000000001" data-duration="0.73" data-track-index="0"><div id="shock-m4" class="mv" data-layout-allow-overflow><img id="shock-i4" src="assets/img/3-shock.jpg" alt="" /></div></div>
+    </div>
+    <div id="shock-glow"></div>
+    <div id="shock-dim" class="clip" data-start="3.54" data-duration="9.06" data-track-index="1"></div>
+    <div id="shock-vid" class="clip" data-start="3.54" data-duration="9.06" data-track-index="2"><div id="shock-card" data-layout-allow-overflow><img id="shock-clip" src="assets/img/5-spill.jpg" alt="" /><div id="shock-tag">TOMORROW 8:14 AM</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shock-m1", { x: 0, y: 0, scale: 1 }, { x: -115.2, y: -86.4, scale: 1.12, duration: 2.07, ease: "none" }, 0);
+    tl.fromTo("#shock-m2", { x: -692.0, y: -742.9, scale: 2.15 }, { x: -806.5, y: -873.4, scale: 2.35, duration: 1.47, ease: "none" }, 2.07);
+    tl.fromTo("#shock-m3", { x: -162.0, y: -144.0, scale: 1.2 }, { x: -220.5, y: -216.0, scale: 1.3, duration: 9.06, ease: "none" }, 3.54);
+    tl.fromTo("#shock-m4", { x: -806.5, y: -873.4, scale: 2.35 }, { x: -892.5, y: -971.2, scale: 2.5, duration: 0.73, ease: "none" }, 12.600000000000001);
+    tl.fromTo("#shock-glow", { opacity: 0.1 }, { opacity: 1, duration: 0.35, repeat: 37, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#shock-card", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 3.54);
+    tl.fromTo("#shock-clip", { x: -130, y: -330, scale: 1, transformOrigin: "0 0" }, { x: -110, y: -300, scale: 1.02, duration: 7.41, ease: "none" }, 3.54);
+    tl.to("#shock-clip", { x: -350, y: -1060, scale: 1.4, duration: 0.6, ease: "power3.inOut" }, 10.95);
+    window.__timelines["shock"] = tl;
+  </script>
+</template>

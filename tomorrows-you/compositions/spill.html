@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #spill-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 900px at 620px 760px, rgba(255,20,20,.42), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="spill" data-width="1080" data-height="1920">
+    <div id="spill-stage" class="stage" data-layout-allow-overflow>
+      <div id="spill-s1" class="shot clip" data-start="0" data-duration="1.39" data-track-index="0"><div id="spill-m1" class="mv" data-layout-allow-overflow><img id="spill-i1" src="assets/img/5-spill.jpg" alt="" /></div></div>
+      <div id="spill-s2" class="shot clip" data-start="1.39" data-duration="1.78" data-track-index="0"><div id="spill-m2" class="mv" data-layout-allow-overflow><img id="spill-i2" src="assets/img/5-spill.jpg" alt="" /></div></div>
+      <div id="spill-s3" class="shot clip" data-start="3.17" data-duration="2.42" data-track-index="0"><div id="spill-m3" class="mv" data-layout-allow-overflow><img id="spill-i3" src="assets/img/5-spill.jpg" alt="" /></div></div>
+      <div id="spill-s4" class="shot clip" data-start="5.59" data-duration="1.04" data-track-index="0"><div id="spill-m4" class="mv" data-layout-allow-overflow><img id="spill-i4" src="assets/img/5-spill.jpg" alt="" /></div></div>
+      <div id="spill-s5" class="shot clip" data-start="6.63" data-duration="1.04" data-track-index="0"><div id="spill-m5" class="mv" data-layout-allow-overflow><img id="spill-i5" src="assets/img/5-spill.jpg" alt="" /></div></div>
+      <div id="spill-s6" class="shot clip" data-start="7.67" data-duration="1.99" data-track-index="0"><div id="spill-m6" class="mv" data-layout-allow-overflow><img id="spill-i6" src="assets/img/5-spill.jpg" alt="" /></div></div>
+    </div>
+    <div id="spill-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#spill-m1", { x: -972.0, y: -631.0, scale: 1.9 }, { x: -1134.0, y: -734.5, scale: 2.05, duration: 1.39, ease: "none" }, 0);
+    tl.fromTo("#spill-m2", { x: 0, y: 0, scale: 1 }, { x: -64.2, y: -54.0, scale: 1.06, duration: 1.78, ease: "none" }, 1.39);
+    tl.fromTo("#spill-m3", { x: -215.2, y: -480.0, scale: 1.9 }, { x: -286.8, y: -588.0, scale: 2.08, duration: 2.42, ease: "none" }, 3.17);
+    tl.fromTo("#spill-m4", { x: -400.5, y: -1504.0, scale: 2.2 }, { x: -443.2, y: -1606.0, scale: 2.3, duration: 1.04, ease: "none" }, 5.59);
+    tl.fromTo("#spill-m5", { x: 0, y: -1728.0, scale: 1.9 }, { x: 0, y: -1920, scale: 2, duration: 1.04, ease: "none" }, 6.63);
+    tl.fromTo("#spill-m6", { x: -10.8, y: -5.0, scale: 1.02 }, { x: -64.8, y: -80.0, scale: 1.12, duration: 1.99, ease: "none" }, 7.67);
+    tl.fromTo("#spill-glow", { opacity: 0.15 }, { opacity: 1, duration: 0.4, repeat: 23, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#spill-stage", { x: 26, y: -13.0, duration: 0.045, ease: "none" }, 0.12);
+    tl.to("#spill-stage", { x: -20.8, y: 10.4, duration: 0.045, ease: "none" }, 0.165);
+    tl.to("#spill-stage", { x: 14.3, y: -7.2, duration: 0.045, ease: "none" }, 0.21);
+    tl.to("#spill-stage", { x: -7.8, y: 3.9, duration: 0.045, ease: "none" }, 0.255);
+    tl.to("#spill-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 0.3);
+    tl.to("#spill-stage", { x: 14, y: -7.0, duration: 0.045, ease: "none" }, 4.07);
+    tl.to("#spill-stage", { x: -11.2, y: 5.6, duration: 0.045, ease: "none" }, 4.115);
+    tl.to("#spill-stage", { x: 7.7, y: -3.9, duration: 0.045, ease: "none" }, 4.16);
+    tl.to("#spill-stage", { x: -4.2, y: 2.1, duration: 0.045, ease: "none" }, 4.205);
+    tl.to("#spill-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 4.25);
+    window.__timelines["spill"] = tl;
+  </script>
+</template>

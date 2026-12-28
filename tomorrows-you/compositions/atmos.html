@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #atmos-vig, #atmos-black, #atmos-red { position: absolute; inset: 0; }
+    #atmos-vig { background: radial-gradient(ellipse 760px 1150px at 50% 42%, transparent 55%, rgba(3,2,10,.7)), linear-gradient(transparent 50%, rgba(3,2,10,.3) 62%, rgba(3,2,10,.4)); }
+    #atmos-black { background: #000; opacity: 0; } #atmos-red { background: #ff1d1d; opacity: 0; }
+    #root i { position: absolute; border-radius: 50%; background: #ffd9a0; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="atmos" data-width="1080" data-height="1920" data-layout-allow-occlusion>
+    <div id="atmos-vig"></div><i id="dust-0" style="left:281px;top:821px;width:5px;height:5px"></i><i id="dust-1" style="left:132px;top:336px;width:5px;height:5px"></i><i id="dust-2" style="left:859px;top:1767px;width:5px;height:5px"></i><i id="dust-3" style="left:323px;top:1796px;width:5px;height:5px"></i><i id="dust-4" style="left:1005px;top:252px;width:8px;height:8px"></i><i id="dust-5" style="left:238px;top:537px;width:6px;height:6px"></i><i id="dust-6" style="left:1023px;top:962px;width:5px;height:5px"></i><i id="dust-7" style="left:437px;top:1236px;width:5px;height:5px"></i><i id="dust-8" style="left:131px;top:1321px;width:6px;height:6px"></i><i id="dust-9" style="left:761px;top:838px;width:8px;height:8px"></i><i id="dust-10" style="left:335px;top:1082px;width:6px;height:6px"></i><i id="dust-11" style="left:872px;top:288px;width:5px;height:5px"></i><i id="dust-12" style="left:571px;top:1294px;width:8px;height:8px"></i><i id="dust-13" style="left:729px;top:600px;width:5px;height:5px"></i><i id="dust-14" style="left:687px;top:1103px;width:6px;height:6px"></i><i id="dust-15" style="left:642px;top:856px;width:8px;height:8px"></i><div id="atmos-black" data-layout-allow-occlusion></div><div id="atmos-red" data-layout-allow-occlusion></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#dust-0", { x: 0, y: 0, opacity: 0.1 }, { x: 2, y: -139, opacity: 0.55, duration: 11.33, repeat: 10, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-1", { x: 0, y: 0, opacity: 0.1 }, { x: 114, y: -174, opacity: 0.55, duration: 9.41, repeat: 13, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-2", { x: 0, y: 0, opacity: 0.1 }, { x: 17, y: -192, opacity: 0.55, duration: 8.33, repeat: 14, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-3", { x: 0, y: 0, opacity: 0.1 }, { x: -53, y: -154, opacity: 0.55, duration: 11.96, repeat: 10, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-4", { x: 0, y: 0, opacity: 0.1 }, { x: 84, y: -169, opacity: 0.55, duration: 11.84, repeat: 10, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-5", { x: 0, y: 0, opacity: 0.1 }, { x: 102, y: -287, opacity: 0.55, duration: 8.74, repeat: 14, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-6", { x: 0, y: 0, opacity: 0.1 }, { x: -34, y: -271, opacity: 0.55, duration: 12.07, repeat: 10, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-7", { x: 0, y: 0, opacity: 0.1 }, { x: 1, y: -171, opacity: 0.55, duration: 8.07, repeat: 15, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-8", { x: 0, y: 0, opacity: 0.1 }, { x: -46, y: -246, opacity: 0.55, duration: 7.04, repeat: 17, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-9", { x: 0, y: 0, opacity: 0.1 }, { x: -12, y: -253, opacity: 0.55, duration: 8.17, repeat: 15, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-10", { x: 0, y: 0, opacity: 0.1 }, { x: -42, y: -166, opacity: 0.55, duration: 7.97, repeat: 15, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-11", { x: 0, y: 0, opacity: 0.1 }, { x: 40, y: -171, opacity: 0.55, duration: 7.28, repeat: 17, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-12", { x: 0, y: 0, opacity: 0.1 }, { x: -33, y: -137, opacity: 0.55, duration: 9.83, repeat: 12, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-13", { x: 0, y: 0, opacity: 0.1 }, { x: -69, y: -262, opacity: 0.55, duration: 9.48, repeat: 13, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-14", { x: 0, y: 0, opacity: 0.1 }, { x: -9, y: -291, opacity: 0.55, duration: 8.10, repeat: 15, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.fromTo("#dust-15", { x: 0, y: 0, opacity: 0.1 }, { x: 111, y: -182, opacity: 0.55, duration: 10.35, repeat: 11, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 9.42);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 9.64);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 18.5);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 18.72);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 31.83);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 32.05);
+    tl.to("#atmos-red", { opacity: 0.95, duration: 0.05, ease: "power2.in" }, 42.16);
+    tl.to("#atmos-red", { opacity: 0, duration: 0.4, ease: "power2.out" }, 42.23);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 51.67);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 51.89);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 62.94);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 63.16);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 76.19);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 76.41);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 97.16);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 97.38);
+    tl.to("#atmos-black", { opacity: 0.95, duration: 0.2, ease: "power2.in" }, 112.69);
+    tl.to("#atmos-black", { opacity: 0, duration: 0.4, ease: "power2.out" }, 112.91);
+    tl.to("#atmos-black", { opacity: 1, duration: 0.12 }, 123.76);
+    window.__timelines["atmos"] = tl;
+  </script>
+</template>

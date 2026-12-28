@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .lbl { position: absolute; left: 400px; top: 1030px; width: 400px; text-align: center; font: 600 46px Outfit, sans-serif; color: #ffd9a0; rotate: 8.5deg; }
+    #app-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 620px at 620px 860px, rgba(255,160,60,.30), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="app" data-width="1080" data-height="1920">
+    <div id="app-stage" class="stage" data-layout-allow-overflow>
+      <div id="app-s1" class="shot clip" data-start="0" data-duration="3.31" data-track-index="0"><div id="app-m1" class="mv" data-layout-allow-overflow><img id="app-i1" src="assets/img/1-app.jpg" alt="" /><div class="lbl" data-layout-ignore>Tomorrow’s You</div></div></div>
+      <div id="app-s2" class="shot clip" data-start="3.31" data-duration="1.71" data-track-index="0"><div id="app-m2" class="mv" data-layout-allow-overflow><img id="app-i2" src="assets/img/1-app.jpg" alt="" /><div class="lbl" data-layout-ignore>Tomorrow’s You</div></div></div>
+      <div id="app-s3" class="shot clip" data-start="5.02" data-duration="1.84" data-track-index="0"><div id="app-m3" class="mv" data-layout-allow-overflow><img id="app-i3" src="assets/img/1-app.jpg" alt="" /><div class="lbl" data-layout-ignore>Tomorrow’s You</div></div></div>
+      <div id="app-s4" class="shot clip" data-start="6.86" data-duration="2.76" data-track-index="0"><div id="app-m4" class="mv" data-layout-allow-overflow><img id="app-i4" src="assets/img/1-app.jpg" alt="" /><div class="lbl" data-layout-ignore>Tomorrow’s You</div></div></div>
+    </div>
+    <div id="app-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#app-m1", { x: 0, y: 0, scale: 1 }, { x: -108.0, y: -90.0, scale: 1.1, duration: 3.31, ease: "none" }, 0);
+    tl.fromTo("#app-m2", { x: -300.4, y: -554.5, scale: 1.35 }, { x: -393.8, y: -685.0, scale: 1.5, duration: 1.71, ease: "none" }, 3.31);
+    tl.fromTo("#app-m3", { x: -540.0, y: 0, scale: 1.6 }, { x: -621.0, y: 0, scale: 1.72, duration: 1.84, ease: "none" }, 5.02);
+    tl.fromTo("#app-m4", { x: -432.0, y: -728.0, scale: 1.6 }, { x: -583.9, y: -960.5, scale: 1.85, duration: 2.76, ease: "none" }, 6.86);
+    tl.fromTo("#app-glow", { opacity: 0.25 }, { opacity: 1, duration: 1.1, repeat: 7, yoyo: true, ease: "sine.inOut" }, 0);
+    window.__timelines["app"] = tl;
+  </script>
+</template>

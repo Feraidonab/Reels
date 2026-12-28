@@ -1,0 +1,752 @@
+{
+ "total": 123.957,
+ "lines": [
+  {
+   "scene": "app",
+   "start": 0.15,
+   "end": 4.622,
+   "caps": [
+    [
+     "AT 11:47 PM",
+     0.15,
+     2.492
+    ],
+    [
+     "AN APP APPEARED",
+     2.492,
+     3.415
+    ],
+    [
+     "ON *LEO'S PHONE*",
+     3.415,
+     4.622
+    ]
+   ]
+  },
+  {
+   "scene": "app",
+   "start": 5.122,
+   "end": 6.411,
+   "caps": [
+    [
+     "HE NEVER *INSTALLED IT*",
+     5.122,
+     6.411
+    ]
+   ]
+  },
+  {
+   "scene": "app",
+   "start": 6.961,
+   "end": 8.842,
+   "caps": [
+    [
+     "IT WAS CALLED",
+     6.961,
+     7.866
+    ],
+    [
+     "*TOMORROW'S YOU*",
+     7.866,
+     8.842
+    ]
+   ]
+  },
+  {
+   "scene": "smirk",
+   "start": 9.742,
+   "end": 11.113,
+   "caps": [
+    [
+     "IT MADE ONE PROMISE",
+     9.742,
+     11.113
+    ]
+   ]
+  },
+  {
+   "scene": "smirk",
+   "start": 11.413,
+   "end": 13.262,
+   "caps": [
+    [
+     "SEE YOURSELF",
+     11.413,
+     12.306
+    ],
+    [
+     "*ONE DAY EARLY*",
+     12.306,
+     13.262
+    ]
+   ]
+  },
+  {
+   "scene": "smirk",
+   "start": 13.862,
+   "end": 16.624,
+   "caps": [
+    [
+     "LEO SMIRKED",
+     13.862,
+     14.999
+    ],
+    [
+     "JUST ANOTHER PRANK",
+     14.999,
+     16.624
+    ]
+   ]
+  },
+  {
+   "scene": "smirk",
+   "start": 16.974,
+   "end": 18.021,
+   "caps": [
+    [
+     "SO HE *TAPPED IT*",
+     16.974,
+     18.021
+    ]
+   ]
+  },
+  {
+   "scene": "shock",
+   "start": 18.821,
+   "end": 20.417,
+   "caps": [
+    [
+     "A VIDEO BEGAN TO PLAY",
+     18.821,
+     20.417
+    ]
+   ]
+  },
+  {
+   "scene": "shock",
+   "start": 20.867,
+   "end": 21.74,
+   "caps": [
+    [
+     "IT WAS *HIM*",
+     20.867,
+     21.74
+    ]
+   ]
+  },
+  {
+   "scene": "shock",
+   "start": 22.34,
+   "end": 24.492,
+   "caps": [
+    [
+     "THE SAME JACKET",
+     22.34,
+     23.416
+    ],
+    [
+     "THE SAME KITCHEN",
+     23.416,
+     24.492
+    ]
+   ]
+  },
+  {
+   "scene": "shock",
+   "start": 24.842,
+   "end": 27.121,
+   "caps": [
+    [
+     "BUT THE DATE",
+     24.842,
+     25.982
+    ],
+    [
+     "WAS *TOMORROW*",
+     25.982,
+     27.121
+    ]
+   ]
+  },
+  {
+   "scene": "shock",
+   "start": 27.721,
+   "end": 31.248,
+   "caps": [
+    [
+     "AT 8:14 AM",
+     27.721,
+     29.746
+    ],
+    [
+     "LEO *SPILLS HIS COFFEE*",
+     29.746,
+     31.248
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "start": 32.148,
+   "end": 34.525,
+   "caps": [
+    [
+     "THE NEXT MORNING",
+     32.148,
+     33.336
+    ],
+    [
+     "LEO WAS *CAREFUL*",
+     33.336,
+     34.525
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "start": 34.925,
+   "end": 36.352,
+   "caps": [
+    [
+     "BOTH HANDS",
+     34.925,
+     35.74
+    ],
+    [
+     "ON THE CUP",
+     35.74,
+     36.352
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "start": 36.852,
+   "end": 37.755,
+   "caps": [
+    [
+     "*8:12*",
+     36.852,
+     37.755
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "start": 38.355,
+   "end": 39.319,
+   "caps": [
+    [
+     "*8:13*",
+     38.355,
+     39.319
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "start": 39.819,
+   "end": 41.427,
+   "caps": [
+    [
+     "EVEN *THE CAT*",
+     39.819,
+     40.685
+    ],
+    [
+     "WAS WATCHING",
+     40.685,
+     41.427
+    ]
+   ]
+  },
+  {
+   "scene": "spill",
+   "start": 42.327,
+   "end": 43.349,
+   "caps": [
+    [
+     "*8:14*",
+     42.327,
+     43.349
+    ]
+   ]
+  },
+  {
+   "scene": "spill",
+   "start": 43.699,
+   "end": 45.179,
+   "caps": [
+    [
+     "HIS PHONE",
+     43.699,
+     44.365
+    ],
+    [
+     "FLASHED *RED*",
+     44.365,
+     45.179
+    ]
+   ]
+  },
+  {
+   "scene": "spill",
+   "start": 45.479,
+   "end": 47.304,
+   "caps": [
+    [
+     "AND THE CUP WAS",
+     45.479,
+     46.362
+    ],
+    [
+     "*ALREADY FALLING*",
+     46.362,
+     47.304
+    ]
+   ]
+  },
+  {
+   "scene": "spill",
+   "start": 47.904,
+   "end": 51.086,
+   "caps": [
+    [
+     "THE SAME STAIN",
+     47.904,
+     48.942
+    ],
+    [
+     "THE SAME FLOOR",
+     48.942,
+     49.979
+    ],
+    [
+     "*THE SAME SECOND*",
+     49.979,
+     51.086
+    ]
+   ]
+  },
+  {
+   "scene": "mansion",
+   "start": 51.986,
+   "end": 54.009,
+   "caps": [
+    [
+     "THEN THE APP SENT",
+     51.986,
+     52.997
+    ],
+    [
+     "A *SECOND VIDEO*",
+     52.997,
+     54.009
+    ]
+   ]
+  },
+  {
+   "scene": "mansion",
+   "start": 54.459,
+   "end": 55.732,
+   "caps": [
+    [
+     "LEO IN A *MANSION*",
+     54.459,
+     55.732
+    ]
+   ]
+  },
+  {
+   "scene": "mansion",
+   "start": 56.082,
+   "end": 58.216,
+   "caps": [
+    [
+     "A PERFECT SUIT",
+     56.082,
+     57.116
+    ],
+    [
+     "A PERFECT SMILE",
+     57.116,
+     58.216
+    ]
+   ]
+  },
+  {
+   "scene": "mansion",
+   "start": 58.716,
+   "end": 60.338,
+   "caps": [
+    [
+     "UNDER IT",
+     58.716,
+     59.351
+    ],
+    [
+     "ONE QUESTION",
+     59.351,
+     60.338
+    ]
+   ]
+  },
+  {
+   "scene": "mansion",
+   "start": 60.738,
+   "end": 62.356,
+   "caps": [
+    [
+     "DO YOU WANT TO",
+     60.738,
+     61.595
+    ],
+    [
+     "*SWAP PLACES?*",
+     61.595,
+     62.356
+    ]
+   ]
+  },
+  {
+   "scene": "stare",
+   "start": 63.256,
+   "end": 64.755,
+   "caps": [
+    [
+     "LEO *ALMOST* SAID YES",
+     63.256,
+     64.755
+    ]
+   ]
+  },
+  {
+   "scene": "stare",
+   "start": 65.155,
+   "end": 67.275,
+   "caps": [
+    [
+     "BUT HE WATCHED IT AGAIN",
+     65.155,
+     66.713
+    ],
+    [
+     "AND *AGAIN*",
+     66.713,
+     67.275
+    ]
+   ]
+  },
+  {
+   "scene": "stare",
+   "start": 67.775,
+   "end": 69.63,
+   "caps": [
+    [
+     "THE MAN IN THE SUIT",
+     67.775,
+     68.852
+    ],
+    [
+     "*NEVER BLINKED*",
+     68.852,
+     69.63
+    ]
+   ]
+  },
+  {
+   "scene": "stare",
+   "start": 70.23,
+   "end": 72.141,
+   "caps": [
+    [
+     "THEN SLOWLY",
+     70.23,
+     71.08
+    ],
+    [
+     "HIS *EYES MOVED*",
+     71.08,
+     72.141
+    ]
+   ]
+  },
+  {
+   "scene": "stare",
+   "start": 72.741,
+   "end": 75.313,
+   "caps": [
+    [
+     "HE WAS LOOKING AT",
+     72.741,
+     73.834
+    ],
+    [
+     "SOMETHING *BEHIND LEO*",
+     73.834,
+     75.313
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 76.513,
+   "end": 79.197,
+   "caps": [
+    [
+     "LEO SCROLLED DOWN",
+     76.513,
+     78.171
+    ],
+    [
+     "THERE WERE *MORE*",
+     78.171,
+     79.197
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 79.597,
+   "end": 82.889,
+   "caps": [
+    [
+     "LEO IN BED",
+     79.598,
+     80.558
+    ],
+    [
+     "LEO AT BREAKFAST",
+     80.558,
+     81.861
+    ],
+    [
+     "LEO AT WORK",
+     81.861,
+     82.889
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 83.389,
+   "end": 85.52,
+   "caps": [
+    [
+     "EVERY LEO",
+     83.389,
+     84.12
+    ],
+    [
+     "WHO EVER PRESSED *SWAP*",
+     84.12,
+     85.52
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 86.12,
+   "end": 87.577,
+   "caps": [
+    [
+     "HE THOUGHT",
+     86.12,
+     86.667
+    ],
+    [
+     "THEY WERE *WAVING*",
+     86.667,
+     87.577
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 88.277,
+   "end": 90.073,
+   "caps": [
+    [
+     "THEY WERE *KNOCKING*",
+     88.277,
+     89.355
+    ],
+    [
+     "ON THE GLASS",
+     89.355,
+     90.073
+    ]
+   ]
+  },
+  {
+   "scene": "grid",
+   "start": 91.573,
+   "end": 93.878,
+   "caps": [
+    [
+     "TWO OF THEM LEFT HIM",
+     91.573,
+     93.23
+    ],
+    [
+     "*A MESSAGE*",
+     93.23,
+     93.878
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "start": 97.478,
+   "end": 99.031,
+   "caps": [
+    [
+     "NOW LEO",
+     97.478,
+     98.19
+    ],
+    [
+     "HAS TO *CHOOSE*",
+     98.19,
+     99.031
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "start": 99.531,
+   "end": 103.467,
+   "caps": [
+    [
+     "DELETE THE APP",
+     99.531,
+     100.406
+    ],
+    [
+     "AND STAY THE *TIRED LEO*",
+     100.406,
+     102.03
+    ],
+    [
+     "WITH COFFEE ON HIS SHIRT",
+     102.03,
+     103.467
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "start": 103.967,
+   "end": 107.034,
+   "caps": [
+    [
+     "OR TAKE THE HAND",
+     103.967,
+     105.117
+    ],
+    [
+     "OF THE LEO WHO HAS",
+     105.117,
+     106.459
+    ],
+    [
+     "*EVERYTHING*",
+     106.459,
+     107.034
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "start": 107.834,
+   "end": 109.654,
+   "caps": [
+    [
+     "BUT IF THAT LEO",
+     107.834,
+     108.891
+    ],
+    [
+     "HAS EVERYTHING",
+     108.891,
+     109.654
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "start": 110.154,
+   "end": 111.61,
+   "caps": [
+    [
+     "WHY DOES HE",
+     110.154,
+     110.83
+    ],
+    [
+     "WANT TO *LEAVE?*",
+     110.83,
+     111.61
+    ]
+   ]
+  },
+  {
+   "scene": "end",
+   "start": 113.01,
+   "end": 114.698,
+   "caps": [
+    [
+     "NOW THE APP IS",
+     113.01,
+     113.885
+    ],
+    [
+     "ON *YOUR* PHONE",
+     113.885,
+     114.698
+    ]
+   ]
+  },
+  {
+   "scene": "end",
+   "start": 115.198,
+   "end": 115.882,
+   "caps": []
+  },
+  {
+   "scene": "end",
+   "start": 116.482,
+   "end": 117.392,
+   "caps": []
+  },
+  {
+   "scene": "end",
+   "start": 118.292,
+   "end": 119.272,
+   "caps": [
+    [
+     "CHOOSE FAST",
+     118.292,
+     119.272
+    ]
+   ]
+  },
+  {
+   "scene": "end",
+   "start": 119.672,
+   "end": 121.357,
+   "caps": [
+    [
+     "TOMORROW'S YOU",
+     119.672,
+     120.546
+    ],
+    [
+     "*ALREADY DID*",
+     120.546,
+     121.357
+    ]
+   ]
+  }
+ ]
+}

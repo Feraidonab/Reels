@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    @font-face { font-family: "Marker"; src: url("assets/fonts/permanent-marker-latin-400-normal.woff2") format("woff2"); }
+    .sg { position: absolute; display: flex; align-items: center; justify-content: center; text-align: center; font: 400 82px/0.98 Marker, sans-serif; color: #a3131a; }
+    #grid-glow { position: absolute; inset: 0; opacity: 0; box-shadow: inset 0 0 220px rgba(255,20,30,.75); }
+  </style>
+  <div id="root" data-composition-id="grid" data-width="1080" data-height="1920">
+    <div id="grid-stage" class="stage" data-layout-allow-overflow>
+      <div id="grid-s1" class="shot clip" data-start="0" data-duration="3.11" data-track-index="0"><div id="grid-m1" class="mv" data-layout-allow-overflow><img id="grid-i1" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s2" class="shot clip" data-start="3.11" data-duration="0.96" data-track-index="0"><div id="grid-m2" class="mv" data-layout-allow-overflow><img id="grid-i2" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s3" class="shot clip" data-start="4.07" data-duration="1.3" data-track-index="0"><div id="grid-m3" class="mv" data-layout-allow-overflow><img id="grid-i3" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s4" class="shot clip" data-start="5.37" data-duration="1.53" data-track-index="0"><div id="grid-m4" class="mv" data-layout-allow-overflow><img id="grid-i4" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s5" class="shot clip" data-start="6.9" data-duration="2.73" data-track-index="0"><div id="grid-m5" class="mv" data-layout-allow-overflow><img id="grid-i5" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s6" class="shot clip" data-start="9.63" data-duration="2.16" data-track-index="0"><div id="grid-m6" class="mv" data-layout-allow-overflow><img id="grid-i6" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s7" class="shot clip" data-start="11.79" data-duration="3.29" data-track-index="0"><div id="grid-m7" class="mv" data-layout-allow-overflow><img id="grid-i7" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s8" class="shot clip" data-start="15.08" data-duration="2.56" data-track-index="0"><div id="grid-m8" class="mv" data-layout-allow-overflow><img id="grid-i8" src="assets/img/8-grid.jpg" alt="" /></div></div>
+      <div id="grid-s9" class="shot clip" data-start="17.639999999999997" data-duration="1.8" data-track-index="0"><div id="grid-m9" class="mv" data-layout-allow-overflow><img id="grid-i9" src="assets/img/8-grid.jpg" alt="" /><div class="sg" id="grid-t1" style="left:601px;top:935px;width:350px;height:190px;rotate:-5.1deg" data-layout-ignore>DON’T<br>SWAP</div></div></div>
+      <div id="grid-s10" class="shot clip" data-start="19.439999999999998" data-duration="1.53" data-track-index="0"><div id="grid-m10" class="mv" data-layout-allow-overflow><img id="grid-i10" src="assets/img/8-grid.jpg" alt="" /><div class="sg" id="grid-t2" style="left:628px;top:1505px;width:320px;height:190px;rotate:-4.2deg;font-size:70px" data-layout-ignore>LET US<br>OUT</div><div class="sg" id="grid-t1b" style="left:601px;top:935px;width:350px;height:190px;rotate:-5.1deg" data-layout-ignore>DON’T<br>SWAP</div></div></div>
+    </div>
+    <div id="grid-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#grid-m1", { x: -189.0, y: 0, scale: 1.35 }, { x: -189.0, y: -672.0, scale: 1.35, duration: 3.11, ease: "power2.inOut" }, 0);
+    tl.fromTo("#grid-m2", { x: -1066.5, y: -182.0, scale: 2.1 }, { x: -1143.0, y: -224.0, scale: 2.2, duration: 0.96, ease: "none" }, 3.11);
+    tl.fromTo("#grid-m3", { x: -112.1, y: -1213.0, scale: 2.1 }, { x: -143.1, y: -1306.0, scale: 2.2, duration: 1.3, ease: "none" }, 4.07);
+    tl.fromTo("#grid-m4", { x: -105.8, y: -197.8, scale: 2.1 }, { x: -136.5, y: -240.5, scale: 2.2, duration: 1.53, ease: "none" }, 5.37);
+    tl.fromTo("#grid-m5", { x: 0, y: 0, scale: 1 }, { x: -43.2, y: -76.8, scale: 1.08, duration: 2.73, ease: "none" }, 6.9);
+    tl.fromTo("#grid-m6", { x: 0, y: -125.0, scale: 2.2 }, { x: 0, y: -170.0, scale: 2.32, duration: 2.16, ease: "none" }, 9.63);
+    tl.fromTo("#grid-m7", { x: -64.8, y: -115.2, scale: 1.12 }, { x: -108.0, y: -192.0, scale: 1.2, duration: 3.29, ease: "none" }, 11.79);
+    tl.fromTo("#grid-m8", { x: -135.0, y: -480.0, scale: 1.25 }, { x: -189.0, y: -672.0, scale: 1.35, duration: 2.56, ease: "none" }, 15.08);
+    tl.fromTo("#grid-m9", { x: -972.2, y: -1258.2, scale: 1.95 }, { x: -1049.8, y: -1361.8, scale: 2.05, duration: 1.8, ease: "none" }, 17.639999999999997);
+    tl.fromTo("#grid-m10", { x: -1010.2, y: -1824.0, scale: 1.95 }, { x: -1089.7, y: -2016.0, scale: 2.05, duration: 1.53, ease: "none" }, 19.439999999999998);
+    tl.fromTo("#grid-glow", { opacity: 0.2 }, { opacity: 1, duration: 0.8, repeat: 25, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#grid-stage", { x: 22, y: -11.0, duration: 0.045, ease: "none" }, 13.88);
+    tl.to("#grid-stage", { x: -17.6, y: 8.8, duration: 0.045, ease: "none" }, 13.925);
+    tl.to("#grid-stage", { x: 12.1, y: -6.1, duration: 0.045, ease: "none" }, 13.97);
+    tl.to("#grid-stage", { x: -6.6, y: 3.3, duration: 0.045, ease: "none" }, 14.015);
+    tl.to("#grid-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 14.06);
+    tl.to("#grid-stage", { x: 22, y: -11.0, duration: 0.045, ease: "none" }, 14.23);
+    tl.to("#grid-stage", { x: -17.6, y: 8.8, duration: 0.045, ease: "none" }, 14.275);
+    tl.to("#grid-stage", { x: 12.1, y: -6.1, duration: 0.045, ease: "none" }, 14.32);
+    tl.to("#grid-stage", { x: -6.6, y: 3.3, duration: 0.045, ease: "none" }, 14.365);
+    tl.to("#grid-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 14.41);
+    tl.to("#grid-stage", { x: 22, y: -11.0, duration: 0.045, ease: "none" }, 14.58);
+    tl.to("#grid-stage", { x: -17.6, y: 8.8, duration: 0.045, ease: "none" }, 14.625);
+    tl.to("#grid-stage", { x: 12.1, y: -6.1, duration: 0.045, ease: "none" }, 14.67);
+    tl.to("#grid-stage", { x: -6.6, y: 3.3, duration: 0.045, ease: "none" }, 14.715);
+    tl.to("#grid-stage", { x: 0, y: 0.0, duration: 0.045, ease: "none" }, 14.76);
+    tl.fromTo("#grid-t1", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 17.84);
+    tl.fromTo("#grid-t2", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 19.64);
+    window.__timelines["grid"] = tl;
+  </script>
+</template>
