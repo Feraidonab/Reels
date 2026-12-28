@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .pun, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .stage { scale: 1.06; } .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #faces-red { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 1100px at 540px 700px, rgba(255,20,30,.3), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="faces" data-width="1080" data-height="1920">
+    <div id="faces-stage" class="stage" data-layout-allow-overflow>
+      <div id="faces-s1" class="shot clip" data-start="0" data-duration="0.76" data-track-index="0"><div id="faces-p1" class="pun" data-layout-allow-overflow><div id="faces-m1" class="mv" data-layout-allow-overflow><img id="faces-i1" src="assets/img/08-faces.jpg" alt="" /></div></div></div>
+      <div id="faces-s2" class="shot clip" data-start="0.76" data-duration="0.84" data-track-index="0"><div id="faces-p2" class="pun" data-layout-allow-overflow><div id="faces-m2" class="mv" data-layout-allow-overflow><img id="faces-i2" src="assets/img/08-faces.jpg" alt="" /></div></div></div>
+      <div id="faces-s3" class="shot clip" data-start="1.6" data-duration="1.07" data-track-index="0"><div id="faces-p3" class="pun" data-layout-allow-overflow><div id="faces-m3" class="mv" data-layout-allow-overflow><img id="faces-i3" src="assets/img/08-faces.jpg" alt="" /></div></div></div>
+      <div id="faces-s4" class="shot clip" data-start="2.67" data-duration="0.22" data-track-index="0"><div id="faces-p4" class="pun" data-layout-allow-overflow><div id="faces-m4" class="mv" data-layout-allow-overflow><img id="faces-i4" src="assets/img/08-faces.jpg" alt="" /></div></div></div>
+    </div>
+    <div id="faces-red"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#faces-m1", { x: -64.8, y: -73.6, scale: 1.12 }, { x: 0, y: 0, scale: 1, duration: 0.76, ease: "none" }, 0);
+    tl.fromTo("#faces-p1", { scale: 1.1, transformOrigin: "540px 800px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0);
+    tl.fromTo("#faces-m2", { x: 0, y: -1048.0, scale: 2.4 }, { x: 0, y: -1192.0, scale: 2.6, duration: 0.84, ease: "none" }, 0.76);
+    tl.fromTo("#faces-p2", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.76);
+    tl.fromTo("#faces-m3", { x: -486.0, y: -920.0, scale: 1.8 }, { x: -600.0, y: -1100.0, scale: 2.0, duration: 1.07, ease: "none" }, 1.6);
+    tl.fromTo("#faces-p3", { scale: 1.1, transformOrigin: "540px 700px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.6);
+    tl.fromTo("#faces-m4", { x: 0, y: 0, scale: 1 }, { x: -54.0, y: -58.0, scale: 1.1, duration: 0.22, ease: "none" }, 2.67);
+    tl.fromTo("#faces-p4", { scale: 1.1, transformOrigin: "540px 800px" }, { scale: 1, duration: 0.22, ease: "expo.out" }, 2.67);
+    tl.fromTo("#faces-red", { opacity: 0.1 }, { opacity: 1, duration: 0.25, repeat: 10, yoyo: true, ease: "sine.inOut" }, 0);
+    tl.to("#faces-stage", { x: 30, y: -18.0, duration: 0.04, ease: "none" }, 0.02);
+    tl.to("#faces-stage", { x: -24.0, y: 14.4, duration: 0.04, ease: "none" }, 0.06);
+    tl.to("#faces-stage", { x: 16.5, y: -9.9, duration: 0.04, ease: "none" }, 0.1);
+    tl.to("#faces-stage", { x: -9.0, y: 5.4, duration: 0.04, ease: "none" }, 0.14);
+    tl.to("#faces-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 0.18);
+    tl.to("#faces-stage", { x: 18, y: -10.8, duration: 0.04, ease: "none" }, 1.65);
+    tl.to("#faces-stage", { x: -14.4, y: 8.6, duration: 0.04, ease: "none" }, 1.69);
+    tl.to("#faces-stage", { x: 9.9, y: -5.9, duration: 0.04, ease: "none" }, 1.73);
+    tl.to("#faces-stage", { x: -5.4, y: 3.2, duration: 0.04, ease: "none" }, 1.77);
+    tl.to("#faces-stage", { x: 0, y: 0.0, duration: 0.04, ease: "none" }, 1.81);
+    window.__timelines["faces"] = tl;
+  </script>
+</template>

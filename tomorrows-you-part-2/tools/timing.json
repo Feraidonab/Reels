@@ -1,0 +1,740 @@
+{
+ "total": 73.31,
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "A",
+   "start": 0.12,
+   "end": 1.157,
+   "caps": [
+    [
+     "\u201cGOOD MORNING,",
+     0.12,
+     0.913
+    ],
+    [
+     "*SIR.*\u201d",
+     0.913,
+     1.157
+    ]
+   ]
+  },
+  {
+   "scene": "press",
+   "who": "N",
+   "start": 1.607,
+   "end": 3.58,
+   "caps": [
+    [
+     "LAST NIGHT",
+     1.607,
+     2.123
+    ],
+    [
+     "IN YOUR KITCHEN",
+     2.123,
+     2.781
+    ],
+    [
+     "YOU PRESSED *SWAP*",
+     2.781,
+     3.58
+    ]
+   ]
+  },
+  {
+   "scene": "swap",
+   "who": "N",
+   "start": 3.83,
+   "end": 4.681,
+   "caps": [
+    [
+     "THE LIGHTS *DIED*",
+     3.83,
+     4.681
+    ]
+   ]
+  },
+  {
+   "scene": "swap",
+   "who": "N",
+   "start": 4.831,
+   "end": 5.955,
+   "caps": [
+    [
+     "THE FLOOR",
+     4.831,
+     5.291
+    ],
+    [
+     "*CRACKED OPEN*",
+     5.291,
+     5.955
+    ]
+   ]
+  },
+  {
+   "scene": "swap",
+   "who": "L",
+   "start": 6.405,
+   "end": 7.31,
+   "caps": [
+    [
+     "\u201cWHAT IS",
+     6.405,
+     6.827
+    ],
+    [
+     "HAPPENING?!\u201d",
+     6.827,
+     7.31
+    ]
+   ]
+  },
+  {
+   "scene": "swap",
+   "who": "N",
+   "start": 7.43,
+   "end": 10.109,
+   "caps": [
+    [
+     "YOUR WHOLE KITCHEN",
+     7.43,
+     8.274
+    ],
+    [
+     "*SPUN AROUND YOU*",
+     8.274,
+     9.117
+    ],
+    [
+     "AND THE PHONE WHISPERED",
+     9.117,
+     10.109
+    ]
+   ]
+  },
+  {
+   "scene": "swap",
+   "who": "P",
+   "start": 10.309,
+   "end": 11.14,
+   "caps": [
+    [
+     "\u201c*DONE.*\u201d",
+     10.309,
+     11.14
+    ]
+   ]
+  },
+  {
+   "scene": "wake",
+   "who": "N",
+   "start": 12.74,
+   "end": 13.836,
+   "caps": [
+    [
+     "THEN YOU OPEN",
+     12.74,
+     13.455
+    ],
+    [
+     "*YOUR EYES*",
+     13.455,
+     13.836
+    ]
+   ]
+  },
+  {
+   "scene": "wake",
+   "who": "N",
+   "start": 14.186,
+   "end": 15.39,
+   "caps": [
+    [
+     "YOU WAKE UP IN",
+     14.186,
+     14.892
+    ],
+    [
+     "*SILK SHEETS*",
+     14.892,
+     15.39
+    ]
+   ]
+  },
+  {
+   "scene": "wake",
+   "who": "L",
+   "start": 15.51,
+   "end": 16.666,
+   "caps": [
+    [
+     "\u201cWAIT...",
+     15.51,
+     15.773
+    ],
+    [
+     "THIS IS *ALL MINE?*\u201d",
+     15.773,
+     16.666
+    ]
+   ]
+  },
+  {
+   "scene": "watches",
+   "who": "N",
+   "start": 17.016,
+   "end": 18.081,
+   "caps": [
+    [
+     "A CLOSET",
+     17.016,
+     17.46
+    ],
+    [
+     "*FULL OF SUITS*",
+     17.46,
+     18.081
+    ]
+   ]
+  },
+  {
+   "scene": "watches",
+   "who": "N",
+   "start": 18.181,
+   "end": 19.143,
+   "caps": [
+    [
+     "A WALL OF *WATCHES*",
+     18.181,
+     19.143
+    ]
+   ]
+  },
+  {
+   "scene": "cars",
+   "who": "N",
+   "start": 19.393,
+   "end": 20.595,
+   "caps": [
+    [
+     "CARS YOU",
+     19.393,
+     19.822
+    ],
+    [
+     "*CAN'T EVEN NAME*",
+     19.822,
+     20.595
+    ]
+   ]
+  },
+  {
+   "scene": "staff",
+   "who": "N",
+   "start": 22.195,
+   "end": 24.549,
+   "caps": [
+    [
+     "THERE ARE PEOPLE",
+     22.195,
+     22.901
+    ],
+    [
+     "EVERYWHERE",
+     22.901,
+     23.325
+    ],
+    [
+     "AND THEY ALL",
+     23.325,
+     23.89
+    ],
+    [
+     "*WORK FOR YOU*",
+     23.89,
+     24.549
+    ]
+   ]
+  },
+  {
+   "scene": "staff",
+   "who": "S",
+   "start": 24.669,
+   "end": 25.982,
+   "caps": [
+    [
+     "\u201cGOOD MORNING, SIR.\u201d",
+     24.669,
+     25.982
+    ]
+   ]
+  },
+  {
+   "scene": "staff",
+   "who": "N",
+   "start": 26.282,
+   "end": 27.354,
+   "caps": [
+    [
+     "YOU COULD",
+     26.282,
+     26.612
+    ],
+    [
+     "GET USED TO THIS",
+     26.612,
+     27.354
+    ]
+   ]
+  },
+  {
+   "scene": "staff",
+   "who": "N",
+   "start": 27.574,
+   "end": 28.228,
+   "caps": [
+    [
+     "*YOU DO*",
+     27.574,
+     28.228
+    ]
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "N",
+   "start": 28.578,
+   "end": 29.72,
+   "caps": [
+    [
+     "DINNER",
+     28.578,
+     28.878
+    ],
+    [
+     "MUSIC",
+     28.878,
+     29.359
+    ],
+    [
+     "*GOLD*",
+     29.359,
+     29.72
+    ]
+   ]
+  },
+  {
+   "scene": "dinner",
+   "who": "N",
+   "start": 30.42,
+   "end": 31.862,
+   "caps": [
+    [
+     "THIS IS THE",
+     30.42,
+     30.838
+    ],
+    [
+     "*BEST DAY*",
+     30.838,
+     31.304
+    ],
+    [
+     "OF YOUR LIFE",
+     31.304,
+     31.862
+    ]
+   ]
+  },
+  {
+   "scene": "watch",
+   "who": "N",
+   "start": 33.062,
+   "end": 34.33,
+   "caps": [
+    [
+     "THEN YOU NOTICE",
+     33.062,
+     33.738
+    ],
+    [
+     "SOMETHING *SMALL*",
+     33.738,
+     34.33
+    ]
+   ]
+  },
+  {
+   "scene": "watch",
+   "who": "N",
+   "start": 34.78,
+   "end": 36.364,
+   "caps": [
+    [
+     "YOUR NEW WATCH",
+     34.78,
+     35.523
+    ],
+    [
+     "IS TICKING",
+     35.523,
+     35.968
+    ],
+    [
+     "*BACKWARDS*",
+     35.968,
+     36.364
+    ]
+   ]
+  },
+  {
+   "scene": "watch",
+   "who": "L",
+   "start": 37.114,
+   "end": 38.354,
+   "caps": [
+    [
+     "\u201cWHY IS IT GOING",
+     37.114,
+     37.957
+    ],
+    [
+     "*BACKWARDS?*\u201d",
+     37.957,
+     38.354
+    ]
+   ]
+  },
+  {
+   "scene": "chef",
+   "who": "N",
+   "start": 38.754,
+   "end": 39.563,
+   "caps": [
+    [
+     "YOUR CHEF SAYS",
+     38.754,
+     39.563
+    ]
+   ]
+  },
+  {
+   "scene": "chef",
+   "who": "C",
+   "start": 39.643,
+   "end": 40.956,
+   "caps": [
+    [
+     "\u201cGOOD MORNING, SIR.\u201d",
+     39.643,
+     40.956
+    ]
+   ]
+  },
+  {
+   "scene": "chef",
+   "who": "N",
+   "start": 41.306,
+   "end": 41.983,
+   "caps": [
+    [
+     "*IT'S NIGHT*",
+     41.306,
+     41.983
+    ]
+   ]
+  },
+  {
+   "scene": "stop",
+   "who": "N",
+   "start": 42.533,
+   "end": 43.52,
+   "caps": [
+    [
+     "THE MUSIC *STOPS*",
+     42.533,
+     43.52
+    ]
+   ]
+  },
+  {
+   "scene": "stop",
+   "who": "N",
+   "start": 44.42,
+   "end": 47.43,
+   "caps": [
+    [
+     "EVERY PERSON",
+     44.42,
+     45.062
+    ],
+    [
+     "IN THE HOUSE",
+     45.062,
+     45.555
+    ],
+    [
+     "TURNS TO *LOOK AT YOU*",
+     45.555,
+     46.591
+    ],
+    [
+     "AT THE SAME TIME",
+     46.591,
+     47.43
+    ]
+   ]
+  },
+  {
+   "scene": "faces",
+   "who": "N",
+   "start": 47.88,
+   "end": 49.005,
+   "caps": [
+    [
+     "AND THEY ALL HAVE",
+     47.88,
+     48.615
+    ],
+    [
+     "*YOUR FACE*",
+     48.615,
+     49.005
+    ]
+   ]
+  },
+  {
+   "scene": "faces",
+   "who": "L",
+   "start": 49.455,
+   "end": 50.419,
+   "caps": [
+    [
+     "\u201cWHO *ARE*",
+     49.455,
+     49.861
+    ],
+    [
+     "YOU PEOPLE?!\u201d",
+     49.861,
+     50.419
+    ]
+   ]
+  },
+  {
+   "scene": "mirror",
+   "who": "N",
+   "start": 50.769,
+   "end": 52.614,
+   "caps": [
+    [
+     "IN THE MIRROR",
+     50.769,
+     51.23
+    ],
+    [
+     "THE *OLD YOU*",
+     51.23,
+     51.784
+    ],
+    [
+     "IS HITTING THE GLASS",
+     51.784,
+     52.614
+    ]
+   ]
+  },
+  {
+   "scene": "mirror",
+   "who": "N",
+   "start": 53.514,
+   "end": 54.024,
+   "caps": [
+    [
+     "*RUN!*",
+     53.514,
+     54.024
+    ]
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "N",
+   "start": 54.374,
+   "end": 55.398,
+   "caps": [
+    [
+     "YOU OPEN",
+     54.374,
+     54.783
+    ],
+    [
+     "THE FRONT DOOR",
+     54.783,
+     55.398
+    ]
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "N",
+   "start": 55.548,
+   "end": 56.483,
+   "caps": [
+    [
+     "IT'S YOUR",
+     55.548,
+     55.875
+    ],
+    [
+     "*OLD KITCHEN*",
+     55.875,
+     56.483
+    ]
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "L",
+   "start": 56.603,
+   "end": 57.429,
+   "caps": [
+    [
+     "\u201cNO, NO, *NO!*\u201d",
+     56.603,
+     57.429
+    ]
+   ]
+  },
+  {
+   "scene": "door",
+   "who": "N",
+   "start": 57.579,
+   "end": 58.884,
+   "caps": [
+    [
+     "THE COFFEE IS STILL",
+     57.579,
+     58.371
+    ],
+    [
+     "*ON THE FLOOR*",
+     58.371,
+     58.884
+    ]
+   ]
+  },
+  {
+   "scene": "phone",
+   "who": "N",
+   "start": 59.284,
+   "end": 60.23,
+   "caps": [
+    [
+     "YOUR PHONE *BUZZES*",
+     59.284,
+     60.23
+    ]
+   ]
+  },
+  {
+   "scene": "phone",
+   "who": "N",
+   "start": 61.23,
+   "end": 62.511,
+   "caps": [
+    [
+     "\u201cDID YOU ENJOY",
+     61.23,
+     61.937
+    ],
+    [
+     "YOUR *ONE DAY?*",
+     61.937,
+     62.511
+    ]
+   ]
+  },
+  {
+   "scene": "phone",
+   "who": "N",
+   "start": 62.711,
+   "end": 63.839,
+   "caps": [
+    [
+     "NOW *SOMEONE ELSE*",
+     62.711,
+     63.449
+    ],
+    [
+     "WANTS IT",
+     63.449,
+     63.839
+    ]
+   ]
+  },
+  {
+   "scene": "phone",
+   "who": "N",
+   "start": 64.139,
+   "end": 64.827,
+   "caps": [
+    [
+     "*YOURS.*\u201d",
+     64.139,
+     64.827
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "who": "N",
+   "start": 65.527,
+   "end": 67.354,
+   "caps": [
+    [
+     "DO YOU *STAY RICH*",
+     65.527,
+     66.397
+    ],
+    [
+     "AND FORGET",
+     66.397,
+     66.832
+    ],
+    [
+     "WHO YOU ARE",
+     66.832,
+     67.354
+    ]
+   ]
+  },
+  {
+   "scene": "choice",
+   "who": "N",
+   "start": 67.504,
+   "end": 69.011,
+   "caps": [
+    [
+     "OR *GO BACK*",
+     67.504,
+     68.116
+    ],
+    [
+     "AND LOSE *EVERYTHING?*",
+     68.116,
+     69.011
+    ]
+   ]
+  },
+  {
+   "scene": "end",
+   "who": "-",
+   "start": 69.311,
+   "end": 73.311,
+   "caps": []
+  }
+ ]
+}

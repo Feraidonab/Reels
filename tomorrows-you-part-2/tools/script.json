@@ -1,0 +1,381 @@
+[
+ [
+  "hook",
+  [
+   [
+    "A",
+    "Good morning, sir.",
+    "“GOOD MORNING,|*SIR.*”",
+    0.873,
+    0.45
+   ]
+  ]
+ ],
+ [
+  "press",
+  [
+   [
+    "N",
+    "Last night, in your kitchen, you pressed swap!",
+    "LAST NIGHT|IN YOUR KITCHEN|YOU PRESSED *SWAP*",
+    1.086,
+    0.25
+   ]
+  ]
+ ],
+ [
+  "swap",
+  [
+   [
+    "N",
+    "The lights died!",
+    "THE LIGHTS *DIED*",
+    1.086,
+    0.15
+   ],
+   [
+    "N",
+    "The floor cracked open!",
+    "THE FLOOR|*CRACKED OPEN*",
+    1.086,
+    0.45
+   ],
+   [
+    "L",
+    "What is happening?!",
+    "“WHAT IS|HAPPENING?!”",
+    0.97,
+    0.12
+   ],
+   [
+    "N",
+    "Your whole kitchen spun around you, and the phone whispered...",
+    "YOUR WHOLE KITCHEN|*SPUN AROUND YOU*|AND THE PHONE WHISPERED",
+    1.145,
+    0.2
+   ],
+   [
+    "P",
+    "Done.",
+    "“*DONE.*”",
+    0.825,
+    1.6
+   ]
+  ]
+ ],
+ [
+  "wake",
+  [
+   [
+    "N",
+    "Then, you open your eyes.",
+    "THEN YOU OPEN|*YOUR EYES*",
+    1.048,
+    0.35
+   ],
+   [
+    "N",
+    "You wake up in silk sheets!",
+    "YOU WAKE UP IN|*SILK SHEETS*",
+    1.115,
+    0.12
+   ],
+   [
+    "L",
+    "Wait... this is all mine?",
+    "“WAIT...|THIS IS *ALL MINE?*”",
+    0.97,
+    0.35
+   ]
+  ]
+ ],
+ [
+  "watches",
+  [
+   [
+    "N",
+    "A closet full of suits!",
+    "A CLOSET|*FULL OF SUITS*",
+    1.145,
+    0.1
+   ],
+   [
+    "N",
+    "A wall of watches!",
+    "A WALL OF *WATCHES*",
+    1.145,
+    0.25
+   ]
+  ]
+ ],
+ [
+  "cars",
+  [
+   [
+    "N",
+    "Cars you can't even name!",
+    "CARS YOU|*CAN'T EVEN NAME*",
+    1.115,
+    1.6
+   ]
+  ]
+ ],
+ [
+  "staff",
+  [
+   [
+    "N",
+    "There are people everywhere, and they all work for you!",
+    "THERE ARE PEOPLE|EVERYWHERE|AND THEY ALL|*WORK FOR YOU*",
+    1.164,
+    0.12
+   ],
+   [
+    "S",
+    "Good morning, sir.",
+    "“GOOD MORNING, SIR.”",
+    0.97,
+    0.3
+   ],
+   [
+    "N",
+    "You could get used to this.",
+    "YOU COULD|GET USED TO THIS",
+    1.115,
+    0.22
+   ],
+   [
+    "N",
+    "You do.",
+    "*YOU DO*",
+    0.97,
+    0.35
+   ]
+  ]
+ ],
+ [
+  "dinner",
+  [
+   [
+    "N",
+    "Dinner! Music! Gold!",
+    "DINNER|MUSIC|*GOLD*",
+    0.97,
+    0.7
+   ],
+   [
+    "N",
+    "This is the best day of your life!",
+    "THIS IS THE|*BEST DAY*|OF YOUR LIFE",
+    1.086,
+    1.2
+   ]
+  ]
+ ],
+ [
+  "watch",
+  [
+   [
+    "N",
+    "Then you notice something small.",
+    "THEN YOU NOTICE|SOMETHING *SMALL*",
+    1.048,
+    0.45
+   ],
+   [
+    "N",
+    "Your new watch is ticking backwards.",
+    "YOUR NEW WATCH|IS TICKING|*BACKWARDS*",
+    1.048,
+    0.75
+   ],
+   [
+    "L",
+    "Why is it going backwards?",
+    "“WHY IS IT GOING|*BACKWARDS?*”",
+    0.97,
+    0.4
+   ]
+  ]
+ ],
+ [
+  "chef",
+  [
+   [
+    "N",
+    "Your chef says,",
+    "YOUR CHEF SAYS",
+    1.086,
+    0.08
+   ],
+   [
+    "C",
+    "Good morning, sir.",
+    "“GOOD MORNING, SIR.”",
+    0.854,
+    0.35
+   ],
+   [
+    "N",
+    "It's night.",
+    "*IT'S NIGHT*",
+    0.921,
+    0.55
+   ]
+  ]
+ ],
+ [
+  "stop",
+  [
+   [
+    "N",
+    "The music stops.",
+    "THE MUSIC *STOPS*",
+    0.97,
+    0.9
+   ],
+   [
+    "N",
+    "Every person in the house turns to look at you, at the same time.",
+    "EVERY PERSON|IN THE HOUSE|TURNS TO *LOOK AT YOU*|AT THE SAME TIME",
+    1.145,
+    0.45
+   ]
+  ]
+ ],
+ [
+  "faces",
+  [
+   [
+    "N",
+    "And they all have your face!",
+    "AND THEY ALL HAVE|*YOUR FACE*",
+    1.048,
+    0.45
+   ],
+   [
+    "L",
+    "Who ARE you people?!",
+    "“WHO *ARE*|YOU PEOPLE?!”",
+    0.97,
+    0.35
+   ]
+  ]
+ ],
+ [
+  "mirror",
+  [
+   [
+    "N",
+    "In the mirror, the old you is hitting the glass!",
+    "IN THE MIRROR|THE *OLD YOU*|IS HITTING THE GLASS",
+    1.183,
+    0.9
+   ],
+   [
+    "N",
+    "Run!",
+    "*RUN!*",
+    0.97,
+    0.35
+   ]
+  ]
+ ],
+ [
+  "door",
+  [
+   [
+    "N",
+    "You open the front door!",
+    "YOU OPEN|THE FRONT DOOR",
+    1.212,
+    0.15
+   ],
+   [
+    "N",
+    "It's your old kitchen!",
+    "IT'S YOUR|*OLD KITCHEN*",
+    1.145,
+    0.12
+   ],
+   [
+    "L",
+    "No, no, no!",
+    "“NO, NO, *NO!*”",
+    1.018,
+    0.15
+   ],
+   [
+    "N",
+    "The coffee is still on the floor!",
+    "THE COFFEE IS STILL|*ON THE FLOOR*",
+    1.164,
+    0.4
+   ]
+  ]
+ ],
+ [
+  "phone",
+  [
+   [
+    "N",
+    "Your phone buzzes.",
+    "YOUR PHONE *BUZZES*",
+    1.086,
+    1.0
+   ],
+   [
+    "N",
+    "Did you enjoy your one day?",
+    "“DID YOU ENJOY|YOUR *ONE DAY?*",
+    1.018,
+    0.2
+   ],
+   [
+    "N",
+    "Now someone else wants it.",
+    "NOW *SOMEONE ELSE*|WANTS IT",
+    1.048,
+    0.3
+   ],
+   [
+    "N",
+    "Yours.",
+    "*YOURS.*”",
+    0.873,
+    0.7
+   ]
+  ]
+ ],
+ [
+  "choice",
+  [
+   [
+    "N",
+    "Do you stay rich, and forget who you are?",
+    "DO YOU *STAY RICH*|AND FORGET|WHO YOU ARE",
+    1.086,
+    0.15
+   ],
+   [
+    "N",
+    "Or go back, and lose everything?!",
+    "OR *GO BACK*|AND LOSE *EVERYTHING?*",
+    1.086,
+    0.3
+   ]
+  ]
+ ],
+ [
+  "end",
+  [
+   [
+    "-",
+    "",
+    "",
+    1,
+    4.0
+   ]
+  ]
+ ]
+]

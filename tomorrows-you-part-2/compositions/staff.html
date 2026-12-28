@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07070d; }
+    .stage, .mv, .pun, .shot { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .stage { scale: 1.06; } .shot { overflow: hidden; } .mv { transform-origin: 0 0; } .mv img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #staff-glow { position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle 800px at 600px 250px, rgba(255,205,120,.26), transparent); mix-blend-mode: screen; }
+  </style>
+  <div id="root" data-composition-id="staff" data-width="1080" data-height="1920">
+    <div id="staff-stage" class="stage" data-layout-allow-overflow>
+      <div id="staff-s1" class="shot clip" data-start="0" data-duration="0.72" data-track-index="0"><div id="staff-p1" class="pun" data-layout-allow-overflow><div id="staff-m1" class="mv" data-layout-allow-overflow><img id="staff-i1" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+      <div id="staff-s2" class="shot clip" data-start="0.72" data-duration="0.42" data-track-index="0"><div id="staff-p2" class="pun" data-layout-allow-overflow><div id="staff-m2" class="mv" data-layout-allow-overflow><img id="staff-i2" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+      <div id="staff-s3" class="shot clip" data-start="1.14" data-duration="1.35" data-track-index="0"><div id="staff-p3" class="pun" data-layout-allow-overflow><div id="staff-m3" class="mv" data-layout-allow-overflow><img id="staff-i3" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+      <div id="staff-s4" class="shot clip" data-start="2.49" data-duration="1.61" data-track-index="0"><div id="staff-p4" class="pun" data-layout-allow-overflow><div id="staff-m4" class="mv" data-layout-allow-overflow><img id="staff-i4" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+      <div id="staff-s5" class="shot clip" data-start="4.1" data-duration="1.29" data-track-index="0"><div id="staff-p5" class="pun" data-layout-allow-overflow><div id="staff-m5" class="mv" data-layout-allow-overflow><img id="staff-i5" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+      <div id="staff-s6" class="shot clip" data-start="5.39" data-duration="0.99" data-track-index="0"><div id="staff-p6" class="pun" data-layout-allow-overflow><div id="staff-m6" class="mv" data-layout-allow-overflow><img id="staff-i6" src="assets/img/05-staff.jpg" alt="" /></div></div></div>
+    </div>
+    <div id="staff-glow"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#staff-m1", { x: 0, y: 0, scale: 1 }, { x: -75.6, y: -42.4, scale: 1.08, duration: 0.72, ease: "none" }, 0);
+    tl.fromTo("#staff-p1", { scale: 1.1, transformOrigin: "540px 800px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0);
+    tl.fromTo("#staff-m2", { x: -648.0, y: -624.0, scale: 1.6 }, { x: -810.0, y: -750.0, scale: 1.75, duration: 0.42, ease: "none" }, 0.72);
+    tl.fromTo("#staff-p2", { scale: 1.1, transformOrigin: "540px 720px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 0.72);
+    tl.fromTo("#staff-m3", { x: -780.0, y: -980.0, scale: 2.0 }, { x: -879.0, y: -1106.0, scale: 2.15, duration: 1.35, ease: "none" }, 1.14);
+    tl.fromTo("#staff-p3", { scale: 1.1, transformOrigin: "540px 700px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 1.14);
+    tl.fromTo("#staff-m4", { x: -864.0, y: -670.0, scale: 1.8 }, { x: -1026.0, y: -782.5, scale: 1.95, duration: 1.61, ease: "none" }, 2.49);
+    tl.fromTo("#staff-p4", { scale: 1.1, transformOrigin: "540px 680px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 2.49);
+    tl.fromTo("#staff-m5", { x: 0, y: 0, scale: 1.7 }, { x: -15.0, y: 0, scale: 1.85, duration: 1.29, ease: "none" }, 4.1);
+    tl.fromTo("#staff-p5", { scale: 1.1, transformOrigin: "540px 660px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 4.1);
+    tl.fromTo("#staff-m6", { x: -150.0, y: -116.2, scale: 2.3 }, { x: -195.0, y: -166.9, scale: 2.45, duration: 0.99, ease: "none" }, 5.39);
+    tl.fromTo("#staff-p6", { scale: 1.1, transformOrigin: "540px 660px" }, { scale: 1, duration: 0.24, ease: "expo.out" }, 5.39);
+    tl.fromTo("#staff-glow", { opacity: 0.2 }, { opacity: 1, duration: 0.8, repeat: 6, yoyo: true, ease: "sine.inOut" }, 0);
+    window.__timelines["staff"] = tl;
+  </script>
+</template>
