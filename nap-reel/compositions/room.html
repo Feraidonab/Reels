@@ -136,8 +136,8 @@
     tl.fromTo(driver, { t: 0 }, { t: 15, duration: 15, ease: "none" }, 0);
 
     // 1. The promise: five fingers up.
-    talk(0.1, 1.9, "#m-smile");
-    swap("#m-talk", "#m-smile", 1.95);
+    talk(0.15, 1.75, "#m-smile");
+    swap("#m-talk", "#m-smile", 1.85);
     tl.fromTo("#arm-raised", { rotation: 0, svgOrigin: "580 765" }, { rotation: 9, svgOrigin: "580 765", duration: 0.24, repeat: 7, yoyo: true, ease: "sine.inOut" }, 0.1);
     tl.fromTo("#head", { rotation: 0, svgOrigin: "520 715" }, { rotation: -5, svgOrigin: "520 715", duration: 0.45, repeat: 3, yoyo: true, ease: "sine.inOut" }, 0.1);
 
@@ -153,8 +153,8 @@
     tl.set("#body-rot", { rotation: 0, svgOrigin: "520 935" }, 0);
     tl.set("#drop", { y: 0 }, 0);
     flop(2.55);
-    talk(2.8, 3.6, "#m-smile");
-    swap("#m-talk", "#m-snore", 3.65);
+    talk(2.75, 4.15, "#m-smile");
+    swap("#m-talk", "#m-snore", 4.3);
     swap("#e-open", "#e-closed", 3.2);
     tl.fromTo("#m-snore-in", { scale: 0.6, svgOrigin: "4 52" }, { scale: 1.25, svgOrigin: "4 52", duration: 0.5, repeat: 11, yoyo: true, ease: "sine.inOut" }, 3.65);
     tl.fromTo("#torso-breath", { scaleX: 1, svgOrigin: "450 850" }, { scaleX: 1.07, svgOrigin: "450 850", duration: 0.5, repeat: 11, yoyo: true, ease: "sine.inOut" }, 3.65);
@@ -175,6 +175,8 @@
     tl.to("#phone-fall", { y: 230, duration: 0.34, ease: "power2.in" }, 5.6);
     tl.to("#slap-in", { scaleY: 0, duration: 0.25, ease: "power2.in" }, 6.05);
     swap("#slap", "#arm-raised", 6.3);
+    talk(5.76, 6.3, "#m-snore");
+    swap("#m-talk", "#m-snore", 6.35);
     tl.fromTo("#world", { scale: 1, svgOrigin: "350 760" }, { scale: 1.12, svgOrigin: "350 760", duration: 0.25, ease: "power3.out" }, 4.5);
     tl.to("#world", { scale: 1, svgOrigin: "350 760", duration: 0.45, ease: "power2.inOut" }, 6.05);
 
@@ -219,7 +221,7 @@
     tl.to("#drop", { y: 0, duration: 0.3, ease: "power2.out" }, 11.0);
     tl.to("#dark", { opacity: 0.16, duration: 0.08 }, 11.12);
     tl.to("#lamp-glow", { opacity: 0.7, duration: 0.08 }, 11.12);
-    talk(11.05, 12.3, "#m-smile");
+    talk(11.15, 12.3, "#m-smile");
     swap("#m-talk", "#m-smile", 12.6);
     tl.fromTo("#pupils", { x: 0 }, { x: -14, duration: 0.09, ease: "power3.out" }, 11.55);
     tl.to("#pupils", { x: 14, duration: 0.09, ease: "power3.out" }, 11.85);
@@ -232,11 +234,11 @@
     // 7. Lesson not learned: the same five fingers.
     tl.to("#world", { scale: 1, duration: 0.5, ease: "power2.inOut" }, 12.6);
     swap("#e-wide", "#e-open", 12.75);
-    talk(12.95, 13.55, "#m-smile");
+    talk(12.97, 14.7, "#m-smile");
     tl.to("#arm-raised", { rotation: 0, svgOrigin: "580 765", duration: 0.28, ease: "back.out(1.6)" }, 12.8);
     flop(13.7);
-    swap("#m-talk", "#m-snore", 13.95);
-    swap("#e-open", "#e-closed", 13.95);
+    swap("#m-talk", "#m-snore", 14.8);
+    swap("#e-open", "#e-closed", 14.25);
     swap("#cat-wide", "#cat-closed", 14.4);
     tl.to("#dark", { opacity: 0.6, duration: 0.08 }, 14.3);
     tl.to("#lamp-glow", { opacity: 0, duration: 0.08 }, 14.3);
